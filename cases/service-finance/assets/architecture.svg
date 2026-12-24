@@ -1,0 +1,316 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="654" viewBox="0 0 1280 654" xml:lang="ru" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, Liberation Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" text-rendering="geometricPrecision">
+<title id="title">Как формируется ежедневный отчёт</title>
+<desc id="description">Данные из 1С, ежемесячный план и календарь дают оценку результата по двум направлениям.</desc>
+<defs>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r=".95" fill="#b3c9d9" opacity=".3"/></pattern>
+<clipPath id="frame"><rect width="1280" height="654" rx="22"/></clipPath>
+<clipPath id="ledger"><rect x="454" y="67" width="360" height="564" rx="20"/></clipPath>
+<linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="654"><stop offset="0" stop-color="#f2f7fb"/><stop offset="0.5" stop-color="#edf4f9"/><stop offset="1" stop-color="#f3f8fb"/></linearGradient>
+<linearGradient id="gradient4" gradientUnits="userSpaceOnUse" x1="454" y1="77" x2="814" y2="631"><stop offset="0" stop-color="#0a223d"/><stop offset="0.5" stop-color="#103756"/><stop offset="1" stop-color="#115367"/></linearGradient>
+<linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="454" y1="0" x2="810" y2="0"><stop offset="0" stop-color="#0b213c"/><stop offset="0.5" stop-color="#0c2944"/><stop offset="1" stop-color="#0b3045" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="1280" height="654" rx="0" fill="url(#gradient3)"/>
+<rect x="0" y="0" width="1280" height="650" rx="0" fill="url(#dots)"/>
+<text x="215.5" y="42.875" font-size="25" font-weight="700" fill="#0b2843" letter-spacing="-0.3" text-anchor="middle">Источники данных</text>
+<text x="634" y="42.875" font-size="25" font-weight="700" fill="#0b2843" letter-spacing="-0.3" text-anchor="middle">Расчёт показателей</text>
+<text x="1058.5" y="42.875" font-size="25" font-weight="700" fill="#0b2843" letter-spacing="-0.3" text-anchor="middle">Отчёт собственникам</text>
+<g id="sources">
+<rect x="23" y="70" width="385" height="205" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="24" y="68.5" width="383" height="205" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="24" y="67" width="383" height="205" rx="16" fill="#ffffff"/>
+<rect x="24" y="67" width="383" height="205" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="41" y="78" width="41" height="41" rx="12" fill="#ffecdb"/>
+<g transform="translate(49 86) scale(1.042)">
+<path d="M4 3H20V21H4ZM4 9H20M4 15H20M10 3V21M15 9V21" fill="none" stroke="#b84d0e" stroke-width="1.8"/>
+</g>
+<text x="96" y="105.843" font-size="23.5" font-weight="700" fill="#0b2843" letter-spacing="-0.3">Рассылка из 1С</text>
+<path d="M42 128 L389 128" fill="none" stroke="#d7e4ed" stroke-width="1.25"/>
+<g transform="translate(49 138) scale(0.917)">
+<path d="M2 5H14V16H9M5 16H2ZM14 9H19L22 13V16H20M14 16H16M9 17A2 2 0 1 1 5 17A2 2 0 1 1 9 17M20 17A2 2 0 1 1 16 17A2 2 0 1 1 20 17" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="155.994" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Дата и вид ремонта</text>
+<g transform="translate(49 170) scale(0.917)">
+<path d="M5 2H15L20 7V22H5ZM14 2V8H20M8 12H16M8 16H15" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="187.994" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Объём работ в нормо-часах</text>
+<g transform="translate(49 202) scale(0.917)">
+<path d="M4 3H20V21H4ZM4 9H20M4 15H20M10 3V21M15 9V21" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="219.994" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Выручка за работы и детали</text>
+<g transform="translate(49 234) scale(0.917)">
+<path d="M2 5H22V19H2ZM15 12A3 3 0 1 1 9 12A3 3 0 1 1 15 12ZM5 9H6M18 15H19" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="251.994" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Себестоимость материалов</text>
+<rect x="23" y="287" width="385" height="205" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="24" y="285.5" width="383" height="205" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="24" y="284" width="383" height="205" rx="16" fill="#ffffff"/>
+<rect x="24" y="284" width="383" height="205" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="41" y="295" width="41" height="41" rx="12" fill="#e7f1ff"/>
+<g transform="translate(49 303) scale(1.042)">
+<path d="M3 5H21V21H3ZM3 10H21M7 3V7M17 3V7M7 14H8M12 14H13M7 17H8M12 17H13" fill="none" stroke="#285fba" stroke-width="1.8"/>
+</g>
+<text x="96" y="322.842" font-size="23.5" font-weight="700" fill="#0b2843" letter-spacing="-0.3">План на месяц</text>
+<path d="M42 345 L389 345" fill="none" stroke="#d7e4ed" stroke-width="1.25"/>
+<g transform="translate(49 355) scale(0.917)">
+<path d="M8 4H5A2 2 0 0 0 3 6V20A2 2 0 0 0 5 22H19A2 2 0 0 0 21 20V6A2 2 0 0 0 19 4H16M8 3Q8 2 10 2H14Q16 2 16 3V6H8ZM7 14L10 17L17 10" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="372.993" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Нормо-часы и ставка</text>
+<g transform="translate(49 387) scale(0.917)">
+<path d="M3 5H21V21H3ZM3 10H21M7 3V7M17 3V7M7 14H8M12 14H13M7 17H8M12 17H13" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="404.993" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Продажи и наценка</text>
+<g transform="translate(49 419) scale(0.917)">
+<path d="M10 3A9 9 0 1 0 21 14H10ZM14 2V10H22Q21 3 14 2Z" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="436.993" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Фонд оплаты труда</text>
+<g transform="translate(49 451) scale(0.917)">
+<path d="M2 5H14V16H9M5 16H2ZM14 9H19L22 13V16H20M14 16H16M9 17A2 2 0 1 1 5 17A2 2 0 1 1 9 17M20 17A2 2 0 1 1 16 17A2 2 0 1 1 20 17" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="468.993" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Оценка накладных расходов</text>
+<rect x="23" y="504" width="385" height="130" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="24" y="502.5" width="383" height="130" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="24" y="501" width="383" height="130" rx="16" fill="#ffffff"/>
+<rect x="24" y="501" width="383" height="130" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="40" y="542" width="48" height="48" rx="14" fill="#eeebff"/>
+<g transform="translate(50.5 552.5) scale(1.125)">
+<path d="M10 4H4Q2 4 2 6V15Q2 17 4 17H6V21L11 17H20Q22 17 22 15V6Q22 4 20 4ZM6 9H18M6 13H14" fill="none" stroke="#624cac" stroke-width="1.8"/>
+</g>
+<text x="103" y="534.81" font-size="22" font-weight="700" fill="#0b2843" letter-spacing="-0.25">Календарь</text>
+<text x="103" y="564.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.2">Даты начала и конца</text>
+<text x="103" y="589.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.2">месяца, число дней</text>
+<text x="103" y="614.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.2">в отчётном периоде</text>
+</g>
+<g id="registry">
+<rect x="453" y="73" width="362" height="564" rx="21" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="454" y="70" width="360" height="564" rx="20" fill="#153e58" fill-opacity="0.035"/>
+<rect x="454" y="67" width="360" height="564" rx="20" fill="url(#gradient4)"/>
+<g clip-path="url(#ledger)">
+<path d="M300 67 L95 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M300 67 L505 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M333 67 L128 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M333 67 L538 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M366 67 L161 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M366 67 L571 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M399 67 L194 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M399 67 L604 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M432 67 L227 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M432 67 L637 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M465 67 L260 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M465 67 L670 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M498 67 L293 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M498 67 L703 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M531 67 L326 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M531 67 L736 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M564 67 L359 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M564 67 L769 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M597 67 L392 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M597 67 L802 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M630 67 L425 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M630 67 L835 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M663 67 L458 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M663 67 L868 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M696 67 L491 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M696 67 L901 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M729 67 L524 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M729 67 L934 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M762 67 L557 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M762 67 L967 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M795 67 L590 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M795 67 L1000 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M828 67 L623 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M828 67 L1033 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M861 67 L656 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M861 67 L1066 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M894 67 L689 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M894 67 L1099 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M927 67 L722 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M927 67 L1132 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M960 67 L755 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M960 67 L1165 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M993 67 L788 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M993 67 L1198 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1026 67 L821 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1026 67 L1231 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1059 67 L854 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1059 67 L1264 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1092 67 L887 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1092 67 L1297 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<rect x="454" y="67" width="360" height="105" rx="0" fill="url(#gradient5)"/>
+</g>
+<g transform="translate(753 112) scale(.81)">
+<g transform="translate(0 34)">
+<path d="M-51 0V6L0 30V24Z" fill="#357794" stroke="#6ebad5" stroke-width="0.9"/>
+<path d="M51 0V6L0 30V24Z" fill="#17516a" stroke="#6ebad5" stroke-width="0.9"/>
+<path d="M-51 0L0 -24L51 0L0 24Z" fill="#276a86" stroke="#6ebad5" stroke-width="1"/>
+</g>
+<g transform="translate(0 17)">
+<path d="M-51 0V6L0 30V24Z" fill="#198f92" stroke="#75f7d9" stroke-width="0.9"/>
+<path d="M51 0V6L0 30V24Z" fill="#17777c" stroke="#75f7d9" stroke-width="0.9"/>
+<path d="M-51 0L0 -24L51 0L0 24Z" fill="#41c3b9" stroke="#75f7d9" stroke-width="1"/>
+</g>
+<g transform="translate(0 0)">
+<path d="M-51 0V6L0 30V24Z" fill="#6cdcc5" stroke="#ddfff7" stroke-width="0.9"/>
+<path d="M51 0V6L0 30V24Z" fill="#42b6a4" stroke="#ddfff7" stroke-width="0.9"/>
+<path d="M-51 0L0 -24L51 0L0 24Z" fill="#a2ffe5" stroke="#ddfff7" stroke-width="1"/>
+<g transform="matrix(1 .468 -1 .468 0 -13.6)">
+<rect x="0" y="0" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="0" y="10" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="0" y="20" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="10" y="0" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="10" y="10" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="10" y="20" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="20" y="0" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="20" y="10" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="20" y="20" width="8" height="8" rx="1" fill="#105969"/>
+</g>
+</g>
+</g>
+<text x="478" y="106.1" font-size="20" font-weight="600" fill="#84f1d6">Google Таблицы</text>
+<text x="477" y="145.118" font-size="28.5" font-weight="700" fill="#ffffff" letter-spacing="-0.7">Итоги за день</text>
+<path d="M476 175 L792 175" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(476 186) scale(1.083)">
+<path d="M3 5H21V21H3ZM3 10H21M7 3V7M17 3V7M7 14H8M12 14H13M7 17H8M12 17H13" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="515" y="206.668" font-size="21.6" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Вид ремонта</text>
+<text x="515" y="232.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">Свой парк и заказы</text>
+<text x="515" y="255.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">сторонних клиентов</text>
+<path d="M476 266 L792 266" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(476 277) scale(1.083)">
+<path d="M20 6H5A2 2 0 0 1 5 2H17V6M3 4V18Q3 21 6 21H20V16H16A2.5 2.5 0 0 1 16 11H20ZM17 13.5H17.2" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="515" y="297.668" font-size="21.6" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Маржинальная прибыль</text>
+<text x="515" y="323.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">Выручка за вычетом</text>
+<text x="515" y="346.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">стоимости материалов</text>
+<path d="M476 357 L792 357" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(476 368) scale(1.083)">
+<path d="M10 3A9 9 0 1 0 21 14H10ZM14 2V10H22Q21 3 14 2Z" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="515" y="388.668" font-size="21.6" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Накладные расходы</text>
+<text x="515" y="414.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">По доле нормо-часов</text>
+<text x="515" y="437.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">каждого направления</text>
+<path d="M476 448 L792 448" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(476 459) scale(1.083)">
+<path d="M12 2.2L20 5V11C20 16 17 20 12 22C7 20 4 16 4 11V5ZM8.5 11.6L11 14L16 9" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="515" y="479.668" font-size="21.6" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Финрезультат</text>
+<text x="515" y="505.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">С учётом оплаты труда,</text>
+<text x="515" y="528.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">лизинга и других затрат</text>
+<path d="M476 539 L792 539" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(476 550) scale(1.083)">
+<path d="M20 6V2M20 6H16M4 18V22M4 18H8M20 6A9.6 9.6 0 0 0 3 10M4 18A9.6 9.6 0 0 0 21 14M12 7V12L15 14" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="515" y="570.668" font-size="21.6" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Сравнение с планом</text>
+<text x="515" y="596.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">За сопоставимое число</text>
+<text x="515" y="619.851" font-size="19.3" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">календарных дней</text>
+</g>
+<g id="reports">
+<rect x="860" y="70" width="397" height="564" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="861" y="68.5" width="395" height="564" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="861" y="67" width="395" height="564" rx="16" fill="#ffffff"/>
+<rect x="861" y="67" width="395" height="564" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="877" y="93" width="42" height="42" rx="12" fill="#dff6f0"/>
+<g transform="translate(885.5 101.5) scale(1.042)">
+<path d="M8 4H5A2 2 0 0 0 3 6V20A2 2 0 0 0 5 22H19A2 2 0 0 0 21 20V6A2 2 0 0 0 19 4H16M8 3Q8 2 10 2H14Q16 2 16 3V6H8ZM7 14L10 17L17 10" fill="none" stroke="#037868" stroke-width="1.85"/>
+</g>
+<text x="933" y="95.881" font-size="22.2" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Выполнение плана</text>
+<text x="933" y="122.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">За день и с начала</text>
+<text x="933" y="146.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">отчётного месяца</text>
+<path d="M878 161 L1239 161" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="187" width="42" height="42" rx="12" fill="#e7f1ff"/>
+<g transform="translate(885.5 195.5) scale(1.042)">
+<path d="M3 5H21V21H3ZM3 10H21M7 3V7M17 3V7M7 14H8M12 14H13M7 17H8M12 17H13" fill="none" stroke="#285fba" stroke-width="1.85"/>
+</g>
+<text x="933" y="189.881" font-size="22.2" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Экономика работ</text>
+<text x="933" y="216.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Нормо-часы и выручка</text>
+<text x="933" y="240.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">на один нормо-час</text>
+<path d="M878 255 L1239 255" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="281" width="42" height="42" rx="12" fill="#fff0de"/>
+<g transform="translate(885.5 289.5) scale(1.042)">
+<path d="M20 6H5A2 2 0 0 1 5 2H17V6M3 4V18Q3 21 6 21H20V16H16A2.5 2.5 0 0 1 16 11H20ZM17 13.5H17.2" fill="none" stroke="#ae510e" stroke-width="1.85"/>
+</g>
+<text x="933" y="283.881" font-size="22.2" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Продажа запчастей</text>
+<text x="933" y="310.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Себестоимость и наценка</text>
+<text x="933" y="334.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">в рублях и процентах</text>
+<path d="M878 349 L1239 349" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="375" width="42" height="42" rx="12" fill="#efecff"/>
+<g transform="translate(885.5 383.5) scale(1.042)">
+<path d="M3 21H15M5 21V3H14V21M5 10H14M14 13H16Q18 13 18 15V17Q18 20 20 20Q22 20 22 17V9L18 5M19 6V10H22" fill="none" stroke="#624cac" stroke-width="1.85"/>
+</g>
+<text x="933" y="377.881" font-size="22.2" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Маржа</text>
+<text x="933" y="404.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Вклад своего парка</text>
+<text x="933" y="428.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">и сторонних заказов</text>
+<path d="M878 443 L1239 443" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="469" width="42" height="42" rx="12" fill="#dff6f0"/>
+<g transform="translate(885.5 477.5) scale(1.042)">
+<path d="M3 20H21M5 16V13M11.5 16V10M18 16V7M3 9L9 5L13 6L20 2" fill="none" stroke="#037868" stroke-width="1.85"/>
+</g>
+<text x="933" y="471.881" font-size="22.2" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Расходы</text>
+<text x="933" y="498.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Оплата труда, лизинг</text>
+<text x="933" y="522.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">и накладные расходы</text>
+<path d="M878 537 L1239 537" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="563" width="42" height="42" rx="12" fill="#e7f1ff"/>
+<g transform="translate(885.5 571.5) scale(1.042)">
+<path d="M3 4H21V17H11L6 21V17H3ZM7 9H17M7 12H14" fill="none" stroke="#285fba" stroke-width="1.85"/>
+</g>
+<text x="933" y="565.881" font-size="22.2" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Оценка прибыли</text>
+<text x="933" y="592.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Результат с учётом</text>
+<text x="933" y="616.887" font-size="19.4" font-weight="400" fill="#3a576e" letter-spacing="-0.19">расходов сервиса</text>
+</g>
+<g id="connections">
+<path d="M407 169 C434 169 424 202 443 202" fill="none" stroke="#3976ae" stroke-width="2.4"/>
+<circle cx="407" cy="169" r="4.3" fill="#3976ae"/>
+<circle cx="407" cy="169" r="1.65" fill="#ffffff"/>
+<g transform="translate(451 202)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#3976ae" stroke="#3976ae" stroke-width="1.2"/>
+</g>
+<path d="M407 386 C434 386 424 357 443 357" fill="none" stroke="#3976ae" stroke-width="2.4"/>
+<circle cx="407" cy="386" r="4.3" fill="#3976ae"/>
+<circle cx="407" cy="386" r="1.65" fill="#ffffff"/>
+<g transform="translate(451 357)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#3976ae" stroke="#3976ae" stroke-width="1.2"/>
+</g>
+<path d="M407 566 C434 566 424 530 443 530" fill="none" stroke="#3976ae" stroke-width="2.4"/>
+<circle cx="407" cy="566" r="4.3" fill="#3976ae"/>
+<circle cx="407" cy="566" r="1.65" fill="#ffffff"/>
+<g transform="translate(451 530)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#3976ae" stroke="#3976ae" stroke-width="1.2"/>
+</g>
+<path d="M814 349 L834 349" fill="none" stroke="#0b9483" stroke-width="2.4"/>
+<circle cx="814" cy="349" r="4.7" fill="#0b9483"/>
+<circle cx="814" cy="349" r="2" fill="#ffffff"/>
+<path d="M834 114 L834 584" fill="none" stroke="#0b9483" stroke-width="2.25"/>
+<path d="M834 114 L851 114" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="114" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 114)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 208 L851 208" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="208" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 208)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 302 L851 302" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="302" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 302)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 396 L851 396" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="396" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 396)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 490 L851 490" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="490" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 490)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 584 L851 584" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="584" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 584)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+</g>
+<rect x="1" y="1" width="1278" height="652" rx="21" fill="none" stroke="#d4e4ee" stroke-width="1.6"/>
+</g>
+</svg>

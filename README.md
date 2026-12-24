@@ -45,5 +45,10 @@
 <p align="justify">Заменил записи в блокнотах и разрозненные Excel-таблицы единым реестром обслуживания автопарка. Механики отмечали пробег при замене, а таблица <strong>автоматически рассчитывала остаток до следующего обслуживания</strong> по каждому узлу.</p>
 <a href="cases/fleet-service/"><img width="177" src="assets/links/fleet-service.svg" alt="Как планировать ТО →"></a>
 </td>
+<td width="50%" valign="top">
+<p><a href="cases/service-finance/"><img width="100%" src="cases/service-finance/assets/cover.svg" alt="Экономика автосервиса"></a></p>
+<p align="justify">Автоматизировал ежедневный отчёт о марже и прибыли автосервиса для собственников. Разработал <strong>методику распределения накладных расходов по нормо-часам</strong>, чтобы отдельно оценивать ремонт своего парка и заказы сторонних клиентов.</p>
+<a href="cases/service-finance/"><img width="133" src="assets/links/service-finance.svg" alt="Разбор маржи →"></a>
+</td>
 </tr>
 </table>
