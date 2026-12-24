@@ -63,3 +63,7 @@
 ## Что изменилось для собственников
 
 <p align="justify">Каждый день можно было сопоставить результаты своего парка и коммерческих ремонтов. При отклонении от плана собственники видели, какое направление и какая статья повлияли на результат, и могли обсудить это с руководителем сервиса ещё до закрытия месяца.</p>
+
+---
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/fleet-accounting"><img src="../../assets/navigation/prev-fleet-accounting.svg" width="233" alt="Отчётность автопарка"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation#projects"><img src="../../assets/navigation/all-projects.svg" width="155" alt="Все проекты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/transport-economics"><img src="../../assets/navigation/next-transport-economics.svg" width="230" alt="Экономика перевозок"></a></p>

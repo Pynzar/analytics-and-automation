@@ -83,3 +83,7 @@
 - **1 636 активных отгрузок** перенесены без пропусков и дублей. Я сверил их по ID.
 - **99,75% реализаций** из 1С удалось связать с отгрузками в МойСкладе (1 591 из 1 595). В 215 случаях система отметила расхождения.
 - **1 166 зачётов авансов и 359 постоплат** вошли в сверку расчётов с покупателями.
+
+---
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/fleet-service"><img src="../../assets/navigation/prev-fleet-service.svg" width="231" alt="Регламентные работы"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation#projects"><img src="../../assets/navigation/all-projects.svg" width="155" alt="Все проекты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/fleet-accounting"><img src="../../assets/navigation/next-fleet-accounting.svg" width="233" alt="Отчётность автопарка"></a></p>

@@ -63,3 +63,7 @@
 <p align="justify">Чтобы проверить оплату, сотруднику достаточно найти покупателя в отчёте. В одной строке видны план, фактические поступления по дням, остаток долга и комментарий ответственного.</p>
 
 <p align="justify">Если покупатель платит частями, таблица сама складывает платежи и показывает отклонение от плана. Это экономит время на ежедневной сверке — сотруднику остаётся уточнить срок следующего платежа и записать его рядом с суммой.</p>
+
+---
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/transport-economics"><img src="../../assets/navigation/prev-transport-economics.svg" width="230" alt="Экономика перевозок"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation#projects"><img src="../../assets/navigation/all-projects.svg" width="155" alt="Все проекты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/fleet-availability"><img src="../../assets/navigation/next-fleet-availability.svg" width="182" alt="КТГ автопарка"></a></p>

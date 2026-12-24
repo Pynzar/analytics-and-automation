@@ -41,3 +41,7 @@
 ## Что изменилось для руководства
 
 Генеральный директор мог увидеть полную картину по контрагенту в одном отчёте. Помесячная сводная показывала динамику взаиморасчётов, а отчёт за выбранный период объяснял остаток и был готов к отправке в Telegram.
+
+---
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/fleet-availability"><img src="../../assets/navigation/prev-fleet-availability.svg" width="182" alt="КТГ автопарка"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation#projects"><img src="../../assets/navigation/all-projects.svg" width="155" alt="Все проекты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/fleet-service"><img src="../../assets/navigation/next-fleet-service.svg" width="231" alt="Регламентные работы"></a></p>

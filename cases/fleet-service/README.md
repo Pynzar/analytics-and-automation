@@ -71,3 +71,7 @@
 <p align="justify">В одном списке механик видел, <strong>у каких машин его автоколонны интервал уже превышен, а каким предстоит обслуживание в ближайшие 5 000 км</strong>.</p>
 
 <p align="justify"><strong>Следующий этап.</strong> Я планировал использовать прогноз для оценки загрузки ремонтной службы, закупки запчастей и согласования графика вывода техники с логистами. Планирование осталось на стадии прототипа.</p>
+
+---
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/counterparty-settlements"><img src="../../assets/navigation/prev-counterparty-settlements.svg" width="194" alt="Взаиморасчёты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation#projects"><img src="../../assets/navigation/all-projects.svg" width="155" alt="Все проекты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/materials-reconciliation"><img src="../../assets/navigation/next-materials-reconciliation.svg" width="198" alt="Стройматериалы"></a></p>

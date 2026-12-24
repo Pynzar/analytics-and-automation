@@ -48,3 +48,7 @@
 <p align="justify"><strong>Механики</strong> работали с готовым списком тягачей. Им больше не приходилось искать машину в другой выгрузке, переносить километраж и вручную пересчитывать итог по колонне.</p>
 
 <p align="justify"><strong>Руководители автоколонн</strong> могли перейти от дневного КТГ к конкретным машинам и понять, у кого уточнить маршрут, по какой машине проверить срок ремонта и где запросить недостающую отметку. Для ежедневной сводки в Telegram таблица группировала тягачи по причинам простоя и подставляла комментарии и даты выхода.</p>
+
+---
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/receivables-plan-fact"><img src="../../assets/navigation/prev-receivables-plan-fact.svg" width="196" alt="План поступлений"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation#projects"><img src="../../assets/navigation/all-projects.svg" width="155" alt="Все проекты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/counterparty-settlements"><img src="../../assets/navigation/next-counterparty-settlements.svg" width="194" alt="Взаиморасчёты"></a></p>

@@ -79,3 +79,7 @@
 <p align="justify"><strong>Руководители автоколонн</strong> могли разобрать отклонение на совещании, не запрашивая у каждого отдела отдельную выгрузку.</p>
 
 [Выручка до 140 ₽/км](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=610653588) · [Полезный пробег до 47%](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=1637689133) · [Ремонт и шины](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=79146175) · [Расход топлива](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=777976875)
+
+---
+
+<p align="center"><a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/service-finance"><img src="../../assets/navigation/prev-service-finance.svg" width="238" alt="Экономика автосервиса"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation#projects"><img src="../../assets/navigation/all-projects.svg" width="155" alt="Все проекты"></a> &nbsp; <a href="https://github.com/Pynzar/analytics-and-automation/tree/main/cases/receivables-plan-fact"><img src="../../assets/navigation/next-receivables-plan-fact.svg" width="196" alt="План поступлений"></a></p>

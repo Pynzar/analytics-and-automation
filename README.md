@@ -1,14 +1,61 @@
 <picture><img src="assets/portfolio.svg" width="100%" alt="Портфолио — аналитика данных и автоматизация отчётности"></picture>
 
-<p align="justify">Здесь собраны разработанные мной решения в области <strong>аналитики данных, автоматизации бизнес-процессов и управленческой отчётности</strong>.</p>
+<p align="justify"><strong>Проектирую и внедряю системы управленческой отчётности.</strong> Нахожу процессы, в которых команда тратит время на ручные сверки и расчёты, и автоматизирую их. В моих отчётах можно перейти от итогового показателя к конкретной отгрузке, платежу или рейсу.</p>
 
-<p align="justify">В каждом кейсе я показываю, какую задачу решал, что разработал сам и как изменились рабочие процессы. В демотаблицах можно проверить расчёты на тестовых данных.</p>
+<p align="center"><a href="#projects"><img src="assets/navigation/projects.svg" width="140" alt="К проектам"></a> &nbsp; <a href="https://t.me/e_pynzar"><img src="assets/navigation/telegram.svg" width="121" alt="Telegram"></a> &nbsp; <a href="https://spb.hh.ru/resume/c3338617ff09a986780039ed1f44414356794c"><img src="assets/navigation/resume.svg" width="177" alt="Резюме на hh.ru"></a></p>
 
-## Инструменты
+## Компетенции и инструменты
 
-<p align="center"><code>Google&nbsp;Apps&nbsp;Script</code>&emsp;<code>JavaScript</code>&emsp;<code>Wialon&nbsp;API</code>&emsp;<code>Google&nbsp;Sheets&nbsp;API</code>&emsp;<code>Telegram&nbsp;Bot&nbsp;API</code>&emsp;<code>JSON</code></p>
+<table>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/model.svg"></td>
+<td width="93%"><strong>Моделирование данных.</strong> Проектирую единые реестры и витрины для нескольких отделов.<br><em>Справочники · Связи между таблицами · История изменений · Агрегация данных</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/report.svg"></td>
+<td width="93%"><strong>Настройка 1С.</strong> Разрабатываю отчёты под задачи бизнеса и настраиваю рассылки по расписанию.<br><em>1С:Предприятие · 1С:ЗУП · БИТ.Автотранспорт · Универсальный отчёт · Регистры</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/data.svg"></td>
+<td width="93%"><strong>Интеграция систем.</strong> Связываю данные о продажах, оплатах, рейсах и дорожных сборах.<br><em>МойСклад API · Wialon API · REST API · JSON · Автодор · Платон · ЗСД</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/auto.svg"></td>
+<td width="93%"><strong>Автоматизация загрузок (ETL).</strong> Обрабатываю файлы из 1С и загружаю данные в Google Таблицы.<br><em>JavaScript · Google Apps Script · Google Sheets API · Gmail · Google Диск · Триггеры</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/check.svg"></td>
+<td width="93%"><strong>Контроль качества.</strong> Сопоставляю документы и выделяю операции, требующие проверки.<br><em>Проверка полноты загрузки · Поиск дублей · Сверка по ID · Журнал расхождений</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/analysis.svg"></td>
+<td width="93%"><strong>Финансовый анализ.</strong> Разбираю, как объём продаж, цены и затраты влияют на прибыль.<br><em>P&L · Контроль бюджета · План-фактный анализ · Маржинальность · Прогноз выручки</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/dash.svg"></td>
+<td width="93%"><strong>Визуализация данных.</strong> Строю дашборды с переходом от общей суммы к исходной операции.<br><em>Google Таблицы · Excel · Сводные таблицы · Динамические графики · Фильтры</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/send.svg"></td>
+<td width="93%"><strong>Отчётность в Telegram.</strong> Разрабатываю ботов, которые отправляют руководителям готовые сводки.<br><em>Telegram Bot API · Автоматические рассылки · Уведомления об отклонениях</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/jobs.svg"></td>
+<td width="93%"><strong>Анализ бизнес-процессов.</strong> Выявляю повторный ввод данных и лишние этапы сверки.<br><em>Внутренний аудит · Сбор требований · Описание процессов · Прототипирование</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><img alt="" width="36" src="assets/skills/team.svg"></td>
+<td width="93%"><strong>Внедрение решений.</strong> Согласовываю правила расчёта и обучаю команды работе с отчётами.<br><em>Технические задания для разработчиков 1С · Контрольные примеры · Инструкции</em></td>
+</tr>
+</table>
 
-<p align="center"><code>1С:Предприятие</code>&emsp;<code>Google&nbsp;Таблицы</code>&emsp;<code>ИИ-агент</code>&emsp;<code>МойСклад&nbsp;API</code>&emsp;<code>Google&nbsp;Диск</code>&emsp;<code>Gmail</code>&emsp;<code>Excel</code></p>
+<p align="justify">Использую <strong>Claude, Codex и ChatGPT</strong> для создания прототипов и отладки скриптов. Логику расчётов задаю сам, а перед запуском сверяю результаты с исходными документами.</p>
+
+<a name="projects"></a>
+
+## Проекты
+
+В кейсах показываю, как устроены решения. Расчёты можно проверить в демотаблицах на тестовых данных.
 
 <table>
 <tr>
@@ -84,3 +131,5 @@
 </td>
 </tr>
 </table>
+
+<p align="center"><a href="https://t.me/e_pynzar"><img src="assets/navigation/message.svg" width="200" alt="Написать в Telegram"></a> &nbsp; <a href="https://spb.hh.ru/resume/c3338617ff09a986780039ed1f44414356794c"><img src="assets/navigation/resume.svg" width="177" alt="Резюме на hh.ru"></a></p>
