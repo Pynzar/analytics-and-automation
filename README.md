@@ -1,6 +1,14 @@
 <picture><img src="assets/portfolio.svg" width="100%" alt="Аналитика данных и автоматизация отчётности. Финансы и логистика."></picture>
 
-<p align="justify">Меня зовут <strong>Евгений</strong>, я аналитик данных. В ГК «Лагранж» я сам находил, где команда теряет время на ручных сверках, и автоматизировал их. Настраивал отчёты в 1С, объединял данные в Google Таблицах и писал скрипты на Google Apps Script.</p>
+<p align="justify">Здесь собраны разработанные мной решения в области <strong>аналитики данных, автоматизации бизнес-процессов и управленческой отчётности</strong>.</p>
+
+<p align="justify">В каждом кейсе я показываю, какую задачу решал, что разработал сам и как изменились рабочие процессы. В демотаблицах можно проверить расчёты на тестовых данных.</p>
+
+## Инструменты
+
+<p align="center"><code>Google&nbsp;Apps&nbsp;Script</code>&emsp;<code>JavaScript</code>&emsp;<code>Wialon&nbsp;API</code>&emsp;<code>Google&nbsp;Sheets&nbsp;API</code>&emsp;<code>Telegram&nbsp;Bot&nbsp;API</code>&emsp;<code>JSON</code></p>
+
+<p align="center"><code>1С:Предприятие</code>&emsp;<code>Google&nbsp;Таблицы</code>&emsp;<code>ИИ-агент</code>&emsp;<code>МойСклад&nbsp;API</code>&emsp;<code>Google&nbsp;Диск</code>&emsp;<code>Gmail</code>&emsp;<code>Excel</code></p>
 
 <table>
 <tr>
