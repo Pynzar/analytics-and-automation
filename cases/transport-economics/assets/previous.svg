@@ -1,9 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="451" viewBox="0 0 1120 451" xml:lang="ru" role="img" aria-labelledby="title desc">
-<title id="title">Выручка за 15–21 июня 2026 года</title><desc id="desc">План по парку выполнен на 87,9%. АК 1 Север 121,1%, АК 2 Восток 74,6%, АК 3 Запад 64,9%, АК 4 Центр 93,4%, Итого 87,9%.</desc>
-<defs><linearGradient id="header" x2="1" y2=".6"><stop stop-color="#0b213a"/><stop offset="1" stop-color="#115167"/></linearGradient><clipPath id="frame"><rect width="1120" height="451" rx="20"/></clipPath></defs>
-<g clip-path="url(#frame)" font-family="Segoe UI, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
-<rect x="0" y="0" width="1120" height="451" rx="0" fill="#eef5f9"/><rect x="0" y="0" width="1120" height="133" rx="0" fill="url(#header)"/>
-<text x="36" y="43" text-anchor="start" font-size="21" font-weight="600" fill="#cae5f4">Выручка парка   ·   15–21 июня 2026</text><text x="34" y="99" text-anchor="start" font-size="45" font-weight="700" fill="#fff">4 830 545 ₽</text>
-<text x="507" y="43" text-anchor="start" font-size="20" font-weight="500" fill="#cae5f4">Отклонение от плана</text><text x="505" y="98" text-anchor="start" font-size="37" font-weight="700" fill="#ffce98">−661 935 ₽</text>
-<text x="1084" y="43" text-anchor="end" font-size="20" font-weight="500" fill="#cae5f4">Выполнение плана</text><text x="1084" y="99" text-anchor="end" font-size="45" font-weight="700" fill="#fff">87,9%</text>
-<text x="36" y="173" text-anchor="start" font-size="19" font-weight="600" fill="#486478">Автоколонна</text><text x="362" y="173" text-anchor="end" font-size="19" font-weight="600" fill="#486478">План, ₽</text><text x="526" y="173" text-anchor="end" font-size="19" font-weight="600" fill="#486478">Факт, ₽</text><text x="717" y="173" text-anchor="end" font-size="19" font-weight="600" fill="#486478">Разница, ₽</text><text x="1084" y="173" text-anchor="end" font-size="19" font-weight="600" fill="#486478">% плана</text><text x="861" y="173" text-anchor="middle" font-size="18" font-weight="500" fill="#486478">0</text><rect x="18" y="192" width="1084" height="59" rx="8" fill="#fff"/><rect x="35" y="210" width="6" height="24" rx="3" fill="#427bef"/><text x="54" y="229" text-anchor="start" font-size="21" font-weight="600" fill="#16354b">АК 1 · Север</text><text x="362" y="229" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">1 360 720</text><text x="526" y="229" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">1 648 173</text><text x="717" y="229" text-anchor="end" font-size="22" font-weight="700" fill="#007764">+287 453</text><text x="1084" y="229" text-anchor="end" font-size="22" font-weight="700" fill="#007764">121,1%</text><rect x="861" y="214" width="57.4906" height="15" rx="3" fill="#0fa78e"/><rect x="18" y="255" width="1084" height="59" rx="8" fill="#f9fcff"/><rect x="35" y="273" width="6" height="24" rx="3" fill="#e9a226"/><text x="54" y="292" text-anchor="start" font-size="21" font-weight="600" fill="#16354b">АК 2 · Восток</text><text x="362" y="292" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">1 197 960</text><text x="526" y="292" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">893 796</text><text x="717" y="292" text-anchor="end" font-size="22" font-weight="700" fill="#a44216">−304 164</text><text x="1084" y="292" text-anchor="end" font-size="22" font-weight="700" fill="#a44216">74,6%</text><rect x="800.1672" y="277" width="60.8328" height="15" rx="3" fill="#e7874a"/><rect x="18" y="318" width="1084" height="59" rx="8" fill="#fff"/><rect x="35" y="336" width="6" height="24" rx="3" fill="#8663c8"/><text x="54" y="355" text-anchor="start" font-size="21" font-weight="600" fill="#16354b">АК 3 · Запад</text><text x="362" y="355" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">1 588 400</text><text x="526" y="355" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">1 031 437</text><text x="717" y="355" text-anchor="end" font-size="22" font-weight="700" fill="#a44216">−556 963</text><text x="1084" y="355" text-anchor="end" font-size="22" font-weight="700" fill="#a44216">64,9%</text><rect x="749.6074" y="340" width="111.3926" height="15" rx="3" fill="#e7874a"/><rect x="18" y="381" width="1084" height="59" rx="8" fill="#f9fcff"/><rect x="35" y="399" width="6" height="24" rx="3" fill="#0caa9f"/><text x="54" y="418" text-anchor="start" font-size="21" font-weight="600" fill="#16354b">АК 4 · Центр</text><text x="362" y="418" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">1 345 400</text><text x="526" y="418" text-anchor="end" font-size="22" font-weight="400" fill="#16354b">1 257 139</text><text x="717" y="418" text-anchor="end" font-size="22" font-weight="700" fill="#a44216">−88 261</text><text x="1084" y="418" text-anchor="end" font-size="22" font-weight="700" fill="#a44216">93,4%</text><rect x="843.3478" y="403" width="17.6522" height="15" rx="3" fill="#e7874a"/><rect x="860" y="189" width="2" height="250" rx="0" fill="#aec1cb"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="610" viewBox="0 0 1200 610" role="img" aria-labelledby="title description">
+<title id="title">Выручка за 15–21 июня 2026 года</title>
+<desc id="description">Только «Север» превысил план по выручке. Самое большое отставание у «Запада» — 556 963 ₽.</desc>
+<defs><linearGradient id="header" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#0b253d"/><stop offset="1" stop-color="#164b5f"/></linearGradient><clipPath id="card"><rect x="1" y="1" width="1198" height="608" rx="22"/></clipPath></defs>
+<g clip-path="url(#card)" font-family="Segoe UI, Arial, sans-serif">
+<rect width="1200" height="610" fill="#ffffff"/>
+<rect width="1200" height="212" fill="url(#header)"/>
+<text x="36" y="42" font-size="17" font-weight="650" fill="#9be8da">Демо · вымышленные данные</text>
+<text x="36" y="90" font-size="39" font-weight="700" fill="#f5fbff">Выручка за 15–21 июня 2026 года</text>
+<path d="M36 127v62" stroke="#477083" stroke-width="1"/>
+<text x="53" y="144" font-size="18" fill="#bfdbe8">План на неделю</text>
+<text x="53" y="183" font-size="35" font-weight="700" fill="#f5fbff">5 492 480 ₽</text>
+<path d="M422 127v62" stroke="#477083" stroke-width="1"/>
+<text x="439" y="144" font-size="18" fill="#bfdbe8">Фактическая выручка</text>
+<text x="439" y="183" font-size="35" font-weight="700" fill="#f5fbff">4 830 545 ₽</text>
+<path d="M808 127v62" stroke="#477083" stroke-width="1"/>
+<text x="825" y="144" font-size="18" fill="#bfdbe8">Выполнение плана</text>
+<text x="825" y="183" font-size="35" font-weight="700" fill="#ffce98">87,9 %</text>
+<rect y="212" width="1200" height="52" fill="#edf5f9"/>
+<text x="36" y="245" text-anchor="start" font-size="17" font-weight="650" fill="#4a6982">Автоколонна</text>
+<text x="480" y="245" text-anchor="end" font-size="17" font-weight="650" fill="#4a6982">План</text>
+<text x="710" y="245" text-anchor="end" font-size="17" font-weight="650" fill="#4a6982">Факт</text>
+<text x="970" y="245" text-anchor="end" font-size="17" font-weight="650" fill="#4a6982">Отклонение</text>
+<text x="1164" y="245" text-anchor="end" font-size="17" font-weight="650" fill="#4a6982">Выполнение</text>
+<path d="M0 264h1200" stroke="#e1ecf3"/>
+<text x="36" y="300" text-anchor="start" font-size="21" font-weight="400" fill="#102b46">АК 1 · Север</text>
+<text x="480" y="300" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">1 360 720 ₽</text>
+<text x="710" y="300" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">1 648 173 ₽</text>
+<text x="970" y="300" text-anchor="end" font-size="21" font-weight="700" fill="#087566">+287 453 ₽</text>
+<text x="1164" y="300" text-anchor="end" font-size="21" font-weight="700" fill="#087566">121,1 %</text>
+<rect y="321" width="1200" height="57" fill="#f5f9fc"/>
+<path d="M0 321h1200" stroke="#e1ecf3"/>
+<text x="36" y="357" text-anchor="start" font-size="21" font-weight="400" fill="#102b46">АК 2 · Восток</text>
+<text x="480" y="357" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">1 197 960 ₽</text>
+<text x="710" y="357" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">893 796 ₽</text>
+<text x="970" y="357" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">−304 164 ₽</text>
+<text x="1164" y="357" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">74,6 %</text>
+<path d="M0 378h1200" stroke="#e1ecf3"/>
+<text x="36" y="414" text-anchor="start" font-size="21" font-weight="400" fill="#102b46">АК 3 · Запад</text>
+<text x="480" y="414" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">1 588 400 ₽</text>
+<text x="710" y="414" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">1 031 437 ₽</text>
+<text x="970" y="414" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">−556 963 ₽</text>
+<text x="1164" y="414" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">64,9 %</text>
+<rect y="435" width="1200" height="57" fill="#f5f9fc"/>
+<path d="M0 435h1200" stroke="#e1ecf3"/>
+<text x="36" y="471" text-anchor="start" font-size="21" font-weight="400" fill="#102b46">АК 4 · Центр</text>
+<text x="480" y="471" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">1 345 400 ₽</text>
+<text x="710" y="471" text-anchor="end" font-size="21" font-weight="400" fill="#2a4862">1 257 139 ₽</text>
+<text x="970" y="471" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">−88 261 ₽</text>
+<text x="1164" y="471" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">93,4 %</text>
+<rect y="492" width="1200" height="57" fill="#e1f6f1"/>
+<path d="M0 492h1200" stroke="#e1ecf3"/>
+<text x="36" y="528" text-anchor="start" font-size="21" font-weight="700" fill="#102b46">Итого за неделю</text>
+<text x="480" y="528" text-anchor="end" font-size="21" font-weight="700" fill="#102b46">5 492 480 ₽</text>
+<text x="710" y="528" text-anchor="end" font-size="21" font-weight="700" fill="#102b46">4 830 545 ₽</text>
+<text x="970" y="528" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">−661 935 ₽</text>
+<text x="1164" y="528" text-anchor="end" font-size="21" font-weight="700" fill="#af4823">87,9 %</text>
+<rect y="549" width="1200" height="61" fill="#edf5f9"/>
+<text x="36" y="586" font-size="17" fill="#4a6982">Только «Север» превысил план по выручке. Самое большое отставание у «Запада» — 556 963 ₽.</text>
+</g><rect x="1" y="1" width="1198" height="608" rx="22" fill="none" stroke="#d4e5ef" stroke-width="2"/></svg>
