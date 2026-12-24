@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2062" height="1042" viewBox="0 0 2062 1042" xml:lang="ru" role="img" aria-labelledby="title description" font-family="Arial, Liberation Sans, sans-serif" font-size="26.667" fill="#263d4b">
+  <title id="title">Контроль · Данные и проверки</title>
+  <desc id="description">Демолист на 20 сентября 2026 года. Проверены 36 документов. Расхождение по оплатам МойСклада и 1С составляет 0 рублей. 13 документов требуют разбора. Основной цикл завершён без ошибок.</desc>
+  <rect width="2062" height="1042" fill="#dbe5eb"/>
+  <g id="row-1" transform="translate(0 0)">
+    <rect x="0" width="2062" height="64" fill="#18384d"/>
+    <text x="5.5" y="44" textLength="662.4" lengthAdjust="spacingAndGlyphs" font-size="37.333" font-weight="700" fill="#ffffff">КОНТРОЛЬ · ДАННЫЕ И ПРОВЕРКИ</text>
+  </g>
+  <g id="row-2" transform="translate(0 64)">
+    <rect x="0" width="2062" height="52" fill="#e3f2e9"/>
+    <circle cx="24.3" cy="26.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="49" y="36" textLength="810.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Демо · данные на 20.09.2026 · внешние подключения отключены</text>
+  </g>
+  <g id="row-3" transform="translate(0 116)">
+    <rect x="0" width="2062" height="54" fill="#dde3ea"/>
+    <rect x="0" width="2062" height="48" fill="#245b78"/>
+    <text x="5.5" y="32" textLength="297.4" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#ffffff">ИСТОЧНИКИ ДАННЫХ</text>
+    <text x="437.5" y="32" textLength="143.4" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#ffffff">Состояние</text>
+    <text x="823.5" y="32" textLength="230.4" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#ffffff">Последний успех</text>
+    <text x="1145.5" y="32" textLength="438.4" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#ffffff">Результат / следующее действие</text>
+  </g>
+  <g id="row-4" transform="translate(0 170)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="207.4" lengthAdjust="spacingAndGlyphs" font-weight="700">База МойСклад</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="139.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Обновлено</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="182.4" lengthAdjust="spacingAndGlyphs">36 документов</text>
+  </g>
+  <g id="row-5" transform="translate(0 214)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#f5f8fa"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="232.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Рабочие отгрузки</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="139.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Обновлено</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="353.4" lengthAdjust="spacingAndGlyphs">32 отгрузки · 4 исключённых</text>
+  </g>
+  <g id="row-6" transform="translate(0 258)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="120.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Балансы</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="139.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Обновлено</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="201.4" lengthAdjust="spacingAndGlyphs">12 контрагентов</text>
+  </g>
+  <g id="row-7" transform="translate(0 302)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#f5f8fa"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="96.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Заказы</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="139.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Обновлено</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="302.4" lengthAdjust="spacingAndGlyphs">14 заказов · уточнить 10</text>
+  </g>
+  <g id="row-8" transform="translate(0 346)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="265.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Реквизиты отгрузок</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="140.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Проверены</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="387.4" lengthAdjust="spacingAndGlyphs">36 / 36 документов обработано</text>
+  </g>
+  <g id="row-9" transform="translate(0 390)">
+    <rect x="0" width="2062" height="46" fill="#245b78"/>
+    <text x="5.5" y="32" textLength="390.4" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#ffffff">ПРОВЕРКИ И РАСХОЖДЕНИЯ</text>
+  </g>
+  <g id="row-10" transform="translate(0 438)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#fff3d5"/>
+    <text x="5.5" y="30" textLength="272.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Аномалии к разбору</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#fff100" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="156.9" lengthAdjust="spacingAndGlyphs" fill="#7c5a12">13 к разбору</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="330.4" lengthAdjust="spacingAndGlyphs" fill="#14569b">Открыть разбор аномалий</text>
+    <path d="M1146 33H1475" stroke="#14569b" stroke-width="2"/>
+  </g>
+  <g id="row-11" transform="translate(0 482)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#f5f8fa"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="205.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Себестоимость</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="137.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Проверено</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="329.4" lengthAdjust="spacingAndGlyphs">Себестоимость заполнена</text>
+  </g>
+  <g id="row-12" transform="translate(0 526)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="221.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Сверка оплат 1С</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="205.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Суммы сходятся</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="290.4" lengthAdjust="spacingAndGlyphs">Разница МС ↔ 1С · 0 ₽</text>
+  </g>
+  <g id="row-13" transform="translate(0 570)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#f5f8fa"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="320.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Оплаты без реализации</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="46.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Нет</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="486.4" lengthAdjust="spacingAndGlyphs">Все проводки связаны с реализациями</text>
+  </g>
+  <g id="row-14" transform="translate(0 614)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="322.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Оплачено, нет связи МС</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="46.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Нет</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="475.4" lengthAdjust="spacingAndGlyphs">Все реализации связаны с отгрузками</text>
+  </g>
+  <g id="row-15" transform="translate(0 658)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#f5f8fa"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="169.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Дубли оплат</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="149.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Не найдены</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="380.4" lengthAdjust="spacingAndGlyphs">Платёж + реализация + сумма</text>
+  </g>
+  <g id="row-16" transform="translate(0 702)">
+    <rect x="0" width="2062" height="48" fill="#245b78"/>
+    <text x="5.5" y="32" textLength="298.4" lengthAdjust="spacingAndGlyphs" font-weight="700" fill="#ffffff">РАСПИСАНИЕ И СБОИ</text>
+  </g>
+  <g id="row-17" transform="translate(0 750)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="204.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Основной цикл</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="125.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Завершён</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="300.4" lengthAdjust="spacingAndGlyphs">Учебный пример сверки</text>
+  </g>
+  <g id="row-18" transform="translate(0 794)">
+    <rect x="0" width="432" height="38" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="38" fill="#f5f8fa"/>
+    <text x="5.5" y="28" textLength="197.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Полная сверка</text>
+    <text x="437.5" y="28" textLength="67.4" lengthAdjust="spacingAndGlyphs">Демо</text>
+    <text x="823.5" y="28" textLength="29.4" lengthAdjust="spacingAndGlyphs">—</text>
+    <text x="1145.5" y="28" textLength="483.4" lengthAdjust="spacingAndGlyphs">В рабочей версии · воскресенье, 03:00</text>
+  </g>
+  <g id="row-19" transform="translate(0 834)">
+    <rect x="0" width="432" height="38" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="38" fill="#ffffff"/>
+    <text x="5.5" y="28" textLength="225.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Автообновление</text>
+    <text x="437.5" y="28" textLength="139.4" lengthAdjust="spacingAndGlyphs">Отключено</text>
+    <text x="823.5" y="28" textLength="29.4" lengthAdjust="spacingAndGlyphs">—</text>
+    <text x="1145.5" y="28" textLength="415.4" lengthAdjust="spacingAndGlyphs">Данные примера зафиксированы</text>
+  </g>
+  <g id="row-20" transform="translate(0 874)">
+    <rect x="0" width="432" height="38" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="38" fill="#f5f8fa"/>
+    <text x="5.5" y="28" textLength="290.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Следующее действие</text>
+    <text x="437.5" y="28" textLength="134.4" lengthAdjust="spacingAndGlyphs">Проверить</text>
+    <text x="823.5" y="28" textLength="29.4" lengthAdjust="spacingAndGlyphs">—</text>
+    <text x="1145.5" y="28" textLength="233.4" lengthAdjust="spacingAndGlyphs" fill="#14569b">Перейти к заказам</text>
+    <path d="M1146 31H1378" stroke="#14569b" stroke-width="2"/>
+  </g>
+  <g id="row-21" transform="translate(0 914)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#ffffff"/>
+    <rect x="432" width="386" height="42" fill="#e3f2e9"/>
+    <text x="5.5" y="30" textLength="253.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Последняя ошибка</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="46.9" lengthAdjust="spacingAndGlyphs" fill="#22653f">Нет</text>
+    <text x="823.5" y="30" textLength="29.4" lengthAdjust="spacingAndGlyphs">—</text>
+    <text x="1145.5" y="30" textLength="148.4" lengthAdjust="spacingAndGlyphs">Ошибок нет</text>
+  </g>
+  <g id="row-22" transform="translate(0 958)">
+    <rect x="0" width="432" height="38" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="38" fill="#ffffff"/>
+    <text x="5.5" y="28" textLength="207.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Открыть листы</text>
+    <text x="437.5" y="28" textLength="111.4" lengthAdjust="spacingAndGlyphs" fill="#14569b">Отгрузки</text>
+    <path d="M438 31H548" stroke="#14569b" stroke-width="2"/>
+    <text x="823.5" y="28" textLength="111.4" lengthAdjust="spacingAndGlyphs" fill="#14569b">Балансы</text>
+    <path d="M824 31H934" stroke="#14569b" stroke-width="2"/>
+    <text x="1145.5" y="28" textLength="220.4" lengthAdjust="spacingAndGlyphs" fill="#14569b">Разбор аномалий</text>
+    <path d="M1146 31H1365" stroke="#14569b" stroke-width="2"/>
+  </g>
+  <g id="row-23" transform="translate(0 998)">
+    <rect x="0" width="432" height="42" fill="#eef3f6"/>
+    <rect x="432" width="1630" height="42" fill="#f5f8fa"/>
+    <text x="5.5" y="30" textLength="146.4" lengthAdjust="spacingAndGlyphs" font-weight="700">Данные 1С</text>
+    <circle cx="456.3" cy="22.4" r="13.8" fill="#16c60c" stroke="#000" stroke-width="1.8"/>
+    <text x="482" y="32" textLength="131.9" lengthAdjust="spacingAndGlyphs">Загружено</text>
+    <text x="823.5" y="30" textLength="178.4" lengthAdjust="spacingAndGlyphs">20.09.26 09:00</text>
+    <text x="1145.5" y="30" textLength="484.4" lengthAdjust="spacingAndGlyphs">4 учебных отчёта · без доступа к почте</text>
+  </g>
+</svg>
