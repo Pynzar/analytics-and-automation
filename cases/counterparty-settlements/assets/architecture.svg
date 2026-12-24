@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="508" viewBox="0 0 1200 508" role="img" aria-labelledby="title description">
+<title id="title">Архитектура отчётности по взаиморасчётам</title>
+<desc id="description">Из 1С, банковских и наличных операций в единый реестр операций. Далее формируются помесячная сводная, сальдо за период и текст для Telegram.</desc>
+<defs><pattern id="grid" width="21" height="21" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="1" fill="#dbeaf2"/></pattern><linearGradient id="navy" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#0c253e"/><stop offset="1" stop-color="#12536a"/></linearGradient><marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5 0 10z" fill="#149680"/></marker></defs>
+<rect x="1" y="1" width="1198" height="506" rx="22" fill="#f3f9fc" stroke="#d4e5ef" stroke-width="2"/>
+<rect x="3" y="3" width="1194" height="502" rx="20" fill="url(#grid)" opacity=".72"/>
+<g font-family="Segoe UI, Arial, sans-serif">
+<text x="186" y="53" text-anchor="middle" fill="#152e48" font-size="23" font-weight="700">Источники данных</text>
+<rect x="26" y="75" width="320" height="338" rx="20" fill="#fff" stroke="#d8e7f0" stroke-width="2"/>
+<rect x="41" y="95" width="290" height="91" rx="13" fill="#f3f8fc"/>
+<circle cx="57" cy="120" r="4" fill="#118873"/>
+<text x="73" y="126" fill="#112e49" font-size="19" font-weight="700">Расчёты из 1С</text>
+<text x="73" y="150" fill="#52718a" font-size="16"><tspan>Выгрузки по покупателям</tspan><tspan x="73" dy="20">и поставщикам</tspan></text>
+<rect x="41" y="199" width="290" height="91" rx="13" fill="#f3f8fc"/>
+<circle cx="57" cy="224" r="4" fill="#118873"/>
+<text x="73" y="230" fill="#112e49" font-size="19" font-weight="700">Расчётный счёт</text>
+<text x="73" y="254" fill="#52718a" font-size="16"><tspan>Поступления и списания</tspan><tspan x="73" dy="20">по контрагенту</tspan></text>
+<rect x="41" y="303" width="290" height="91" rx="13" fill="#f3f8fc"/>
+<circle cx="57" cy="328" r="4" fill="#118873"/>
+<text x="73" y="334" fill="#112e49" font-size="19" font-weight="700">Наличные операции</text>
+<text x="73" y="358" fill="#52718a" font-size="16"><tspan>Отдельный реестр</tspan><tspan x="73" dy="20">взаиморасчётов</tspan></text>
+<text x="600" y="53" text-anchor="middle" fill="#152e48" font-size="23" font-weight="700">Единый реестр</text>
+<rect x="401" y="75" width="398" height="338" rx="20" fill="url(#navy)" stroke="#145d72" stroke-width="2"/>
+<rect x="416" y="95" width="368" height="91" rx="13" fill="#164761"/>
+<circle cx="432" cy="120" r="4" fill="#76ead2"/>
+<text x="448" y="126" fill="#f5ffff" font-size="19" font-weight="700">Единый формат операций</text>
+<text x="448" y="150" fill="#c1e6f2" font-size="16"><tspan>Дата, сумма, основание</tspan><tspan x="448" dy="20">и направление</tspan></text>
+<rect x="416" y="199" width="368" height="91" rx="13" fill="#164761"/>
+<circle cx="432" cy="224" r="4" fill="#76ead2"/>
+<text x="448" y="230" fill="#f5ffff" font-size="19" font-weight="700">Договоры и платежи</text>
+<text x="448" y="254" fill="#c1e6f2" font-size="16"><tspan>Перевозка, поставка, ремонт</tspan><tspan x="448" dy="20">и движение денег</tspan></text>
+<rect x="416" y="303" width="368" height="91" rx="13" fill="#164761"/>
+<circle cx="432" cy="328" r="4" fill="#76ead2"/>
+<text x="448" y="334" fill="#f5ffff" font-size="19" font-weight="700">Расчёт за период</text>
+<text x="448" y="358" fill="#c1e6f2" font-size="16"><tspan>Остатки на начало и конец</tspan><tspan x="448" dy="20">и обороты между ними</tspan></text>
+<text x="1014" y="53" text-anchor="middle" fill="#152e48" font-size="23" font-weight="700">Отчёты для руководства</text>
+<rect x="854" y="75" width="320" height="338" rx="20" fill="#fff" stroke="#d8e7f0" stroke-width="2"/>
+<rect x="869" y="95" width="290" height="91" rx="13" fill="#f3f8fc"/>
+<circle cx="885" cy="120" r="4" fill="#118873"/>
+<text x="901" y="126" fill="#112e49" font-size="19" font-weight="700">Сводная по месяцам</text>
+<text x="901" y="150" fill="#52718a" font-size="16"><tspan>Динамика сумм по видам</tspan><tspan x="901" dy="20">взаиморасчётов</tspan></text>
+<rect x="869" y="199" width="290" height="91" rx="13" fill="#f3f8fc"/>
+<circle cx="885" cy="224" r="4" fill="#118873"/>
+<text x="901" y="230" fill="#112e49" font-size="19" font-weight="700">Сальдо за период</text>
+<text x="901" y="254" fill="#52718a" font-size="16"><tspan>Кто кому должен</tspan><tspan x="901" dy="20">и как менялся остаток</tspan></text>
+<rect x="869" y="303" width="290" height="91" rx="13" fill="#f3f8fc"/>
+<circle cx="885" cy="328" r="4" fill="#118873"/>
+<text x="901" y="334" fill="#112e49" font-size="19" font-weight="700">Сводка для Telegram</text>
+<text x="901" y="358" fill="#52718a" font-size="16"><tspan>Готовый текст с суммами</tspan><tspan x="901" dy="20">за выбранные даты</tspan></text>
+<path d="M354 245H389" fill="none" stroke="#149680" stroke-width="3" marker-end="url(#arrow)"/>
+<path d="M807 245H841" fill="none" stroke="#149680" stroke-width="3" marker-end="url(#arrow)"/>
+<rect x="26" y="433" width="1148" height="49" rx="12" fill="#dff6f1" stroke="#a9ddd3"/>
+<text x="600" y="464" text-anchor="middle" fill="#147669" font-size="20" font-weight="700">Один реестр объясняет, из каких операций сложился остаток</text>
+</g></svg>
