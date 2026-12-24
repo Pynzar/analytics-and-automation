@@ -17,21 +17,21 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<p><a href="cases/receivables-plan-fact/"><img width="100%" src="cases/receivables-plan-fact/assets/cover.svg" alt="План поступлений"></a></p>
-<p align="justify">Автоматизировал контроль исполнения плана поступлений и дебиторской задолженности. Реализовал сверку платежей с учётом частичных оплат и внеплановых поступлений <strong>в разрезе каждого покупателя</strong>.</p>
-<a href="cases/receivables-plan-fact/"><img width="178" src="assets/links/receivables-plan-fact.svg" alt="Разбор поступлений →"></a>
+<p><a href="cases/service-finance/"><img width="100%" src="cases/service-finance/assets/cover.svg" alt="Экономика автосервиса"></a></p>
+<p align="justify">Автоматизировал ежедневный отчёт о марже и прибыли автосервиса для собственников. Разработал <strong>методику распределения накладных расходов по нормо-часам</strong>, чтобы отдельно оценивать ремонт своего парка и заказы сторонних клиентов.</p>
+<a href="cases/service-finance/"><img width="133" src="assets/links/service-finance.svg" alt="Разбор маржи →"></a>
 </td>
-<td width="50%" valign="top">
-<p><a href="cases/counterparty-settlements/"><img width="100%" src="cases/counterparty-settlements/assets/cover.png" alt="Взаиморасчёты"></a></p>
-<p align="justify">Разработал для генерального директора инструмент контроля взаиморасчётов с контрагентом. Объединил финансовые и хозяйственные операции в едином реестре с возможностью <strong>восстановить задолженность на любую дату</strong>.</p>
-<a href="cases/counterparty-settlements/"><img width="156" src="assets/links/counterparty-settlements.svg" alt="Как менялся долг →"></a>
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <p><a href="cases/transport-economics/"><img width="100%" src="cases/transport-economics/assets/economics-cover.svg" alt="Экономика перевозок"></a></p>
 <p align="justify">Перестроил еженедельную отчётность по экономике перевозок. Автоматизировал план-фактный анализ выручки, пробега и эксплуатационных показателей с <strong>детализацией от автопарка до отдельного тягача</strong>.</p>
 <a href="cases/transport-economics/"><img width="147" src="assets/links/transport-economics.svg" alt="Разбор выручки →"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<p><a href="cases/receivables-plan-fact/"><img width="100%" src="cases/receivables-plan-fact/assets/cover.svg" alt="План поступлений"></a></p>
+<p align="justify">Автоматизировал контроль исполнения плана поступлений и дебиторской задолженности. Реализовал сверку платежей с учётом частичных оплат и внеплановых поступлений <strong>в разрезе каждого покупателя</strong>.</p>
+<a href="cases/receivables-plan-fact/"><img width="178" src="assets/links/receivables-plan-fact.svg" alt="Разбор поступлений →"></a>
 </td>
 <td width="50%" valign="top">
 <p><a href="cases/fleet-availability/"><img width="100%" src="cases/fleet-availability/assets/cover.svg" alt="КТГ автопарка"></a></p>
@@ -41,14 +41,14 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
+<p><a href="cases/counterparty-settlements/"><img width="100%" src="cases/counterparty-settlements/assets/cover.png" alt="Взаиморасчёты"></a></p>
+<p align="justify">Разработал для генерального директора инструмент контроля взаиморасчётов с контрагентом. Объединил финансовые и хозяйственные операции в едином реестре с возможностью <strong>восстановить задолженность на любую дату</strong>.</p>
+<a href="cases/counterparty-settlements/"><img width="156" src="assets/links/counterparty-settlements.svg" alt="Как менялся долг →"></a>
+</td>
+<td width="50%" valign="top">
 <p><a href="cases/fleet-service/"><img width="100%" src="cases/fleet-service/assets/cover.svg" alt="Регламентные работы"></a></p>
 <p align="justify">Заменил записи в блокнотах и разрозненные Excel-таблицы единым реестром обслуживания автопарка. Механики отмечали пробег при замене, а таблица <strong>автоматически рассчитывала остаток до следующего обслуживания</strong> по каждому узлу.</p>
 <a href="cases/fleet-service/"><img width="177" src="assets/links/fleet-service.svg" alt="Как планировать ТО →"></a>
-</td>
-<td width="50%" valign="top">
-<p><a href="cases/service-finance/"><img width="100%" src="cases/service-finance/assets/cover.svg" alt="Экономика автосервиса"></a></p>
-<p align="justify">Автоматизировал ежедневный отчёт о марже и прибыли автосервиса для собственников. Разработал <strong>методику распределения накладных расходов по нормо-часам</strong>, чтобы отдельно оценивать ремонт своего парка и заказы сторонних клиентов.</p>
-<a href="cases/service-finance/"><img width="133" src="assets/links/service-finance.svg" alt="Разбор маржи →"></a>
 </td>
 </tr>
 </table>
