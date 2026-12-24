@@ -6,36 +6,36 @@
 <tr>
 <td width="50%" valign="top">
 <p><a href="cases/materials-reconciliation/"><img width="100%" src="cases/materials-reconciliation/assets/cover.svg" alt="Стройматериалы"></a></p>
-<p align="justify">Связал данные 1С и сервиса «МойСклад» для двух компаний. Система нашла отгрузки для <strong>99,75% реализаций из 1С</strong> и выделила 215 расхождений для проверки.</p>
+<p align="justify">Разработал и внедрил систему управленческого учёта для двух юридических лиц. Автоматизировал сверку заказов, отгрузок и оплат между 1С и МойСклад. <strong>99,75% документов реализации удалось сопоставить с отгрузками.</strong></p>
 <a href="cases/materials-reconciliation/"><strong>Как устроена сверка →</strong></a>
 </td>
 <td width="50%" valign="top">
 <p><a href="cases/fleet-accounting/"><img width="100%" src="cases/fleet-accounting/assets/cover.svg" alt="Отчётность автопарка"></a></p>
-<p align="justify">Объединил данные 1С, Wialon и платных дорог в одном реестре. <strong>Четыре отдела</strong> перестали дублировать выгрузки, а система автоматически готовила <strong>девять отчётов</strong>.</p>
+<p align="justify">Объединил данные четырёх подразделений в единую систему отчётности. Автоматизировал сбор, обработку данных и формирование <strong>девяти управленческих отчётов</strong>, освободив сотрудников от регулярных ручных выгрузок.</p>
 <a href="cases/fleet-accounting/"><strong>Как связаны отчёты →</strong></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <p><a href="cases/receivables-plan-fact/"><img width="100%" src="cases/receivables-plan-fact/assets/cover.svg" alt="План поступлений"></a></p>
-<p align="justify">Связал план поступлений с двумя отчётами 1С. Таблица учитывает частичные платежи и показывает, <strong>от кого ещё ждут оплату</strong>, даже если общий план на неделю выполнен.</p>
+<p align="justify">Автоматизировал контроль исполнения плана поступлений и дебиторской задолженности. Реализовал сверку платежей с учётом частичных оплат и внеплановых поступлений <strong>в разрезе каждого покупателя</strong>.</p>
 <a href="cases/receivables-plan-fact/"><strong>Разбор поступлений →</strong></a>
 </td>
 <td width="50%" valign="top">
 <p><a href="cases/counterparty-settlements/"><img width="100%" src="cases/counterparty-settlements/assets/cover.png" alt="Взаиморасчёты"></a></p>
-<p align="justify">Собрал для генерального директора единый реестр работ, поставок и платежей. На любую дату видно, <strong>кто кому должен</strong> и какие операции изменили остаток.</p>
+<p align="justify">Разработал для генерального директора инструмент контроля взаиморасчётов с контрагентом. Объединил финансовые и хозяйственные операции в едином реестре с возможностью <strong>восстановить задолженность на любую дату</strong>.</p>
 <a href="cases/counterparty-settlements/"><strong>Как менялся долг →</strong></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 <p><a href="cases/transport-economics/"><img width="100%" src="cases/transport-economics/assets/economics-cover.svg" alt="Экономика перевозок"></a></p>
-<p align="justify">Заменил еженедельную сборку файлов в Excel одним отчётом. При смене даты он показывает, <strong>какие автоколонны отстают</strong>, даже если парк в целом выполнил план.</p>
+<p align="justify">Перестроил еженедельную отчётность по экономике перевозок. Автоматизировал план-фактный анализ выручки, пробега и эксплуатационных показателей с <strong>детализацией от автопарка до отдельного тягача</strong>.</p>
 <a href="cases/transport-economics/"><strong>Разбор выручки →</strong></a>
 </td>
 <td width="50%" valign="top">
 <p><a href="cases/fleet-availability/"><img width="100%" src="cases/fleet-availability/assets/cover.svg" alt="КТГ автопарка"></a></p>
-<p align="justify">Автоматизировал расчёт готовности парка. Сверка отметок механиков с пробегом <strong>по VIN и дате</strong> помогает отличить короткий рейс от простоя и проверить срок ремонта.</p>
+<p align="justify">Автоматизировал расчёт коэффициента технической готовности автопарка. Настроил ежедневную сверку статусов техники с фактическим пробегом для <strong>контроля простоев, ремонтов и выхода машин на линию</strong>.</p>
 <a href="cases/fleet-availability/"><strong>Как считается КТГ →</strong></a>
 </td>
 </tr>
