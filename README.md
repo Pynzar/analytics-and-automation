@@ -1,6 +1,6 @@
 <picture><img src="assets/portfolio.svg" width="100%" alt="Аналитика данных и автоматизация отчётности. Финансы и логистика."></picture>
 
-<p align="justify">Меня зовут <strong>Евгений</strong>. Я аналитик данных. В ГК «Лагранж» я находил, где сотрудники тратят время на ручные сверки, и сам внедрял автоматизацию. Настраивал отчёты в 1С, объединял данные в Google Таблицах и писал скрипты на Google Apps Script.</p>
+<p align="justify">Меня зовут <strong>Евгений</strong>, я аналитик данных. В ГК «Лагранж» я сам находил, где команда теряет время на ручных сверках, и автоматизировал их. Настраивал отчёты в 1С, объединял данные в Google Таблицах и писал скрипты на Google Apps Script.</p>
 
 <table>
 <tr>
@@ -18,7 +18,7 @@
 <tr>
 <td width="50%" valign="top">
 <p><a href="cases/receivables-plan-fact/"><img width="100%" src="cases/receivables-plan-fact/assets/cover.svg" alt="План поступлений"></a></p>
-<p align="justify">Связал план оплат с двумя отчётами 1С. Даже если компания выполнила недельный план, видно, <strong>от кого ещё ждут оплату</strong> и у кого уточнить срок.</p>
+<p align="justify">Связал план поступлений с двумя отчётами 1С. Таблица учитывает частичные платежи и показывает, <strong>от кого ещё ждут оплату</strong>, даже если общий план на неделю выполнен.</p>
 <a href="cases/receivables-plan-fact/"><strong>Разбор поступлений →</strong></a>
 </td>
 <td width="50%" valign="top">
@@ -31,7 +31,7 @@
 <td width="50%" valign="top">
 <p><a href="cases/transport-economics/"><img width="100%" src="cases/transport-economics/assets/economics-cover.svg" alt="Экономика перевозок"></a></p>
 <p align="justify">Заменил еженедельную сборку файлов в Excel одним отчётом. При смене даты он показывает, <strong>какие автоколонны отстают</strong>, даже если парк в целом выполнил план.</p>
-<a href="cases/transport-economics/"><strong>Разбор выручки за неделю →</strong></a>
+<a href="cases/transport-economics/"><strong>Разбор выручки →</strong></a>
 </td>
 <td width="50%" valign="top">
 <p><a href="cases/fleet-availability/"><img width="100%" src="cases/fleet-availability/assets/cover.svg" alt="КТГ автопарка"></a></p>
