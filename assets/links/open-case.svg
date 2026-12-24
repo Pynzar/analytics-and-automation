@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="144" viewBox="0 0 160 36" role="img" xml:lang="ru">
+<title>Открыть кейс</title>
+<style>.pill{fill:#eef5fc;stroke:#d9e8f8}.label{fill:#103759}.arrow{stroke:#0969da}@media(prefers-color-scheme:dark){.pill{fill:#15283d;stroke:#2c4866}.label{fill:#e8f2fc}.arrow{stroke:#80bdff}}</style>
+<rect class="pill" x=".5" y=".5" width="159" height="35" rx="9"/>
+<text class="label" font-family="Segoe UI, Arial, sans-serif" font-size="15.5" font-weight="600" x="14" y="23.5" text-rendering="optimizeLegibility">Открыть кейс</text>
+<path class="arrow" d="M133 23L143 13M134 13H143V22" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="2"/>
+</svg>
