@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 184" width="4160" height="736" role="img" xml:lang="ru" aria-labelledby="title desc">
+<title id="title">Контрольная сверка рабочей базы</title>
+<desc id="desc">Связи найдены для 1 591 из 1 595 реализаций. Перенесено 1 636 активных отгрузок. В отчёте по балансам 77 контрагентов.</desc>
+<defs><linearGradient id="bg" x2="100%" y2="20%"><stop stop-color="#0a2038"/><stop offset="1" stop-color="#154862"/></linearGradient></defs>
+<rect width="1040" height="184" rx="15" fill="url(#bg)"/>
+<g font-family="Segoe UI,Arial,sans-serif" text-rendering="geometricPrecision">
+<path d="M25 27h27" stroke="#59e6cb" stroke-width="4" stroke-linecap="round"/>
+<text x="66" y="33" font-size="16" letter-spacing="1.6" font-weight="600" fill="#b2efe6">КОНТРОЛЬНАЯ СВЕРКА</text><text text-anchor="end" x="1015" y="33" font-size="17" fill="#d5ecf6">Рабочая база · 13 декабря 2026</text>
+<path d="M25 51H1015M355 70V162M685 70V162" stroke="#84b6cd" stroke-opacity=".35"/>
+<g transform="translate(26 0)">
+<text y="106" font-size="44" font-weight="700" fill="#7df4d6">99,75%</text>
+<path transform="translate(253 78) scale(1.1)" d="M3 12l6 6L21 5" stroke="#77e7d6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text y="135" font-size="20" fill="#e3f2f9">доля сопоставленных<tspan x="0" dy="23">реализаций</tspan></text></g>
+<g transform="translate(380 0)">
+<text y="106" font-size="44" font-weight="700" fill="#ffffff">1 636</text>
+<path transform="translate(253 78) scale(1.1)" d="M2 6l10-4 10 4-10 5zM2 12l10 5 10-5M2 18l10 5 10-5" stroke="#77e7d6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text y="135" font-size="20" fill="#e3f2f9">активных отгрузок<tspan x="0" dy="23">без пропусков и дублей</tspan></text></g>
+<g transform="translate(710 0)">
+<text y="106" font-size="44" font-weight="700" fill="#fff">77</text>
+<path transform="translate(253 78) scale(1.1)" d="M2 21v-3c0-6 14-6 14 0v3M17 5a4 4 0 0 1 0 7M18 15q4 1 4 6M13 8a4 4 0 1 1-8 0 4 4 0 1 1 8 0" stroke="#77e7d6" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<text y="135" font-size="20" fill="#e3f2f9">контрагентов<tspan x="0" dy="23">в отчёте по балансам</tspan></text></g>
+</g></svg>
