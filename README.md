@@ -39,4 +39,11 @@
 <a href="cases/fleet-availability/"><img width="158" src="assets/links/fleet-availability.svg" alt="Как считается КТГ →"></a>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<p><a href="cases/fleet-service/"><img width="100%" src="cases/fleet-service/assets/cover.svg" alt="Регламентные работы"></a></p>
+<p align="justify">Заменил записи в блокнотах и разрозненные Excel-таблицы единым реестром обслуживания автопарка. Механики отмечали пробег при замене, а таблица <strong>автоматически рассчитывала остаток до следующего обслуживания</strong> по каждому узлу.</p>
+<a href="cases/fleet-service/"><img width="177" src="assets/links/fleet-service.svg" alt="Как планировать ТО →"></a>
+</td>
+</tr>
 </table>
