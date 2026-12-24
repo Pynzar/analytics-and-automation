@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4480" height="1560" viewBox="0 0 1120 390" role="img" aria-labelledby="title description" xml:lang="ru" font-family="Segoe UI,Arial,sans-serif" text-rendering="geometricPrecision">
+<title id="title">Автоколонна «Восток» за 22–28 июня</title><desc id="description">На линии пять машин из пяти. В плане две машины с двумя водителями, по факту все с одним. Пробег на 1 990 км ниже плана. Выручка на километр после вычетов ниже плана на 7,46 рубля.</desc>
+<defs><linearGradient id="header" x2="95%" y2="35%"><stop stop-color="#0b213a"/><stop offset="1" stop-color="#115167"/></linearGradient><clipPath id="frame"><rect x="1" y="1" width="1118" height="388" rx="16"/></clipPath></defs>
+<g clip-path="url(#frame)"><rect width="1120" height="390" fill="#eff6fa"/><rect width="1120" height="83" fill="url(#header)"/>
+<text x="30" y="53" font-size="29" font-weight="700" fill="#fff">АК 2 · Восток</text><text x="1090" y="51" font-size="20" font-weight="600" text-anchor="end" fill="#a2f5e1">22–28 июня 2026 года · Тестовые данные</text>
+<g font-size="20" fill="#3c5a73" font-weight="600"><text x="30" y="117">Показатель</text><text x="610" y="117" text-anchor="end">План</text><text x="841" y="117" text-anchor="end">Факт</text><text x="1090" y="117" text-anchor="end">Отклонение</text></g>
+<g transform="translate(0 134)" font-size="22" fill="#102c47">
+<rect width="1120" height="50" fill="#fff"/>
+<text x="30" y="33" font-weight="500">Машины в работе</text><text x="610" y="33" text-anchor="end">5</text><text x="841" y="33" text-anchor="end" font-weight="650">5</text><text x="1090" y="33" text-anchor="end" fill="#047563" font-weight="700">0</text></g>
+<g transform="translate(0 185)" font-size="22" fill="#102c47">
+<rect width="1120" height="50" fill="#fff4df"/>
+<text x="30" y="33" font-weight="650">Из них с двумя водителями</text><text x="610" y="33" text-anchor="end">2</text><text x="841" y="33" text-anchor="end" font-weight="650">0</text><text x="1090" y="33" text-anchor="end" fill="#ab460e" font-weight="700">−2</text></g>
+<g transform="translate(0 236)" font-size="22" fill="#102c47">
+<rect width="1120" height="50" fill="#fff"/>
+<text x="30" y="33" font-weight="500">Пробег</text><text x="610" y="33" text-anchor="end">10 450 км</text><text x="841" y="33" text-anchor="end" font-weight="650">8 460 км</text><text x="1090" y="33" text-anchor="end" fill="#ab460e" font-weight="700">−1 990 км</text></g>
+<g transform="translate(0 287)" font-size="22" fill="#102c47">
+<rect width="1120" height="50" fill="#fff"/>
+<text x="30" y="33" font-weight="500">Выручка на км после вычетов</text><text x="610" y="33" text-anchor="end">143,00 ₽</text><text x="841" y="33" text-anchor="end" font-weight="650">135,54 ₽</text><text x="1090" y="33" text-anchor="end" fill="#ab460e" font-weight="700">−7,46 ₽</text></g>
+<text x="30" y="371" fill="#315574" font-size="19">Вычеты из выручки — платежи по системе «Платон», платные дороги и штрафы от контрагентов.</text></g>
+<rect x="1" y="1" width="1118" height="388" rx="16" stroke="#d1e2ea" fill="none"/></svg>
