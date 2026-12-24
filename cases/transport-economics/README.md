@@ -8,7 +8,7 @@
   <a href="https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=1455169823"><strong>Сводка за неделю</strong></a> &nbsp;·&nbsp;
   <a href="https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=4689410"><strong>План и факт по автоколоннам</strong></a> &nbsp;·&nbsp;
   <a href="https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=1960456448"><strong>Динамика по неделям</strong></a><br>
-  <em>Тестовые данные за 58 недель · Для примера за 22–28 июня выберите в своей копии дату 28.06.2026</em>
+  <em>Тестовые данные за 58 недель</em>
 </p>
 
 <a name="before"></a>
@@ -27,7 +27,12 @@
 
 <a name="control"></a>
 
-## Парк выполнил план на 102,2%. Какие автоколонны отстали?
+## Как я находил причины отклонений
+
+<p align="justify">В сводке я показал вклад каждой автоколонны в общий результат. По отстающей колонне руководитель мог проверить состав экипажей, пробег и выручку на километр, а затем открыть список тягачей с отклонениями и прочитать комментарии логистов.</p>
+
+<details>
+<summary><strong>Сводка парка · Какие автоколонны отстали при перевыполнении общего плана?</strong></summary>
 
 <p align="justify">В демопримере за 22–28 июня парк превысил недельный план на <strong>121 699 ₽</strong>. При этом «Восток» и «Центр» вместе недобрали <strong>468 072 ₽</strong>. Их отставание перекрыли «Север» и «Запад».</p>
 
@@ -35,16 +40,16 @@
 
 <p align="justify"><strong>С чего начать разбор?</strong> У «Востока» самое большое отставание — 356 728 ₽. В отчёте я вывел рядом число работающих машин, состав экипажей, пробег и выручку на километр. Так руководитель мог проверить, какие показатели отклонились от плана.</p>
 
-<details>
-<summary><strong>Сравнить с предыдущей неделей · 15–21 июня</strong></summary>
-
 <p align="justify">Неделей ранее парк выполнил план на <strong>87,9%</strong>. К следующей неделе показатель «Запада» вырос с 64,9% до 109,7%. «Восток» и «Центр» оба раза остались ниже плана.</p>
 
 <picture><img src="assets/revenue-previous.svg" alt="Выручка за 15–21 июня составила 4 830 545 ₽. Отставание от плана — 661 935 ₽. Только Север перевыполнил план." width="100%"></picture>
 
-[Сопоставить результаты двух недель](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=1960456448&range=A33:M34)\n\n</details>
+[Сопоставить результаты двух недель](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=1960456448&range=A33:M34)
 
-## «Восток» · Все пять машин работали, но пробег ниже плана
+</details>
+
+<details>
+<summary><strong>Автоколонна «Восток» · Почему стоит проверить состав экипажей?</strong></summary>
 
 <picture><img src="assets/east.svg" alt="Восток. В работе пять машин из пяти. Два экипажа планировали усилить вторым водителем, фактически все машины работали с одним. Пробег на 1 990 км ниже плана." width="100%"></picture>
 
@@ -54,12 +59,12 @@
 
 [Проверить план и факт «Востока» за 22–28 июня](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=4689410&range=RL1:SB6)
 
-## Как я находил машины для разбора
-
-<p align="justify">У тягача <strong>Т108 SITRAK</strong> за неделю было 1 570 км пробега и 199 390 ₽ выручки. После вычета дорожных платежей и штрафа осталось <strong>117,08 ₽/км</strong>. Машина попала в список для проверки. В той же строке логист отметил обратный рейс по сниженной ставке.</p>
+</details>
 
 <details>
-<summary><strong>Проверить расчёт по Т108</strong></summary>
+<summary><strong>Тягач Т108 · Как дорожные платежи и штраф повлияли на выручку за километр</strong></summary>
+
+<p align="justify">У тягача <strong>Т108 SITRAK</strong> за неделю было 1 570 км пробега и 199 390 ₽ выручки. После вычета дорожных платежей и штрафа осталось <strong>117,08 ₽/км</strong>. Машина попала в список для проверки. В той же строке логист отметил обратный рейс по сниженной ставке.</p>
 
 | Показатель за неделю | Значение |
 | --- | ---: |
@@ -118,7 +123,7 @@
 | Топливный отдел | У какой машины вырос расход на 100 км и с какой недели началось отклонение. |
 | Руководители автоколонн | За счёт каких машин изменился результат и у кого уточнить причину прямо на совещании. |
 
-[Выручка ≤ 140 ₽/км](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=610653588) · [Полезный пробег ≤ 47%](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=1637689133) · [Ремонт и шины](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=79146175) · [Расход топлива](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=777976875)
+[Низкая выручка на километр](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=610653588) · [Низкая доля полезного пробега](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=1637689133) · [Ремонт и шины](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=79146175) · [Расход топлива](https://docs.google.com/spreadsheets/d/1P-syS4nU9ZVXoYng4pODbniGJaulccnxTU7X4Z0a3nY/edit#gid=777976875)
 
 ---
 
