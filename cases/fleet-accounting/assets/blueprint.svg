@@ -1,0 +1,372 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="834" viewBox="0 0 1280 834" xml:lang="ru" role="img" aria-labelledby="title description" font-family="Segoe UI, Arial, Liberation Sans, sans-serif" stroke-linecap="round" stroke-linejoin="round" text-rendering="geometricPrecision">
+<title id="title">Архитектура отчётности автопарка</title>
+<desc id="description">Реестр «Техника по дням» объединяет данные из 1С и Wialon, выгрузки по платным дорогам из кабинетов «Автодор» и «Платон» и комментарии сотрудников. По нему четыре отдела получают девять отчётов.</desc>
+<defs>
+<pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="14" cy="14" r=".95" fill="#b3c9d9" opacity=".3"/></pattern>
+<clipPath id="frame"><rect width="1280" height="834" rx="22"/></clipPath>
+<clipPath id="ledger"><rect x="454" y="67" width="360" height="657" rx="20"/></clipPath>
+<linearGradient id="gradient3" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="834"><stop offset="0" stop-color="#f2f7fb"/><stop offset="0.5" stop-color="#edf4f9"/><stop offset="1" stop-color="#f3f8fb"/></linearGradient>
+<linearGradient id="gradient4" gradientUnits="userSpaceOnUse" x1="454" y1="77" x2="814" y2="724"><stop offset="0" stop-color="#0a223d"/><stop offset="0.5" stop-color="#103756"/><stop offset="1" stop-color="#115367"/></linearGradient>
+<linearGradient id="gradient5" gradientUnits="userSpaceOnUse" x1="454" y1="0" x2="810" y2="0"><stop offset="0" stop-color="#0b213c"/><stop offset="0.5" stop-color="#0c2944"/><stop offset="1" stop-color="#0b3045" stop-opacity="0"/></linearGradient>
+<linearGradient id="gradient6" gradientUnits="userSpaceOnUse" x1="27" y1="747" x2="1190" y2="747"><stop offset="0" stop-color="#d5f3ed"/><stop offset="1" stop-color="#e4f8f2"/></linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+<rect x="0" y="0" width="1280" height="834" rx="0" fill="url(#gradient3)"/>
+<rect x="0" y="0" width="1280" height="745" rx="0" fill="url(#dots)"/>
+<text x="215.5" y="42.875" font-size="25" font-weight="700" fill="#0b2843" letter-spacing="-0.3" text-anchor="middle">Источники данных</text>
+<text x="634" y="42.875" font-size="25" font-weight="700" fill="#0b2843" letter-spacing="-0.3" text-anchor="middle">Единый реестр</text>
+<text x="1058.5" y="42.875" font-size="25" font-weight="700" fill="#0b2843" letter-spacing="-0.3" text-anchor="middle">Отчёты для отделов</text>
+<g id="sources">
+<rect x="23" y="70" width="385" height="323" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="24" y="68.5" width="383" height="323" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="24" y="67" width="383" height="323" rx="16" fill="#ffffff"/>
+<rect x="24" y="67" width="383" height="323" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="41" y="77" width="41" height="41" rx="12" fill="#ffecdb"/>
+<g transform="translate(49 85) scale(1.042)">
+<path d="M4 3H20V21H4ZM4 9H20M4 15H20M10 3V21M15 9V21" fill="none" stroke="#b84d0e" stroke-width="1.8"/>
+</g>
+<text x="96" y="104.875" font-size="25" font-weight="700" fill="#0b2843" letter-spacing="-0.3">Данные из 1С</text>
+<path d="M42 127 L389 127" fill="none" stroke="#d7e4ed" stroke-width="1.25"/>
+<g transform="translate(49 136) scale(0.917)">
+<path d="M2 17V5H14V17H9M14 9H18.5L22 13.5V17H21M14 17H16M2 17H4M4 17.5A2.5 2.5 0 1 0 9 17.5A2.5 2.5 0 1 0 4 17.5M16 17.5A2.5 2.5 0 1 0 21 17.5A2.5 2.5 0 1 0 16 17.5M14 13.5H21" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="153.994" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Машины и автоколонны</text>
+<g transform="translate(49 167.5) scale(0.917)">
+<path d="M9 10V7A2 2 0 0 0 7 5H4A2 2 0 0 0 2 7V17A2 2 0 0 0 4 19H7A2 2 0 0 0 9 17V14M15 10V7A2 2 0 0 1 17 5H20A2 2 0 0 1 22 7V17A2 2 0 0 1 20 19H17A2 2 0 0 1 15 17V14M6 12H18" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="185.494" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Сцепки тягачей и прицепов</text>
+<g transform="translate(49 199) scale(0.917)">
+<path d="M4 19A10 10 0 1 1 20 19ZM12 14L17.5 8.5M6 12H7M12 6V7M17 12H18M13.5 14A1.5 1.5 0 1 0 10.5 14A1.5 1.5 0 1 0 13.5 14Z" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="216.994" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Пробег за сутки</text>
+<g transform="translate(49 230.5) scale(0.917)">
+<path d="M20 6H5A2 2 0 0 1 5 2H17V6M3 4V18Q3 21 6 21H20V16H16A2.5 2.5 0 0 1 16 11H20ZM17 13.5H17.2" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="248.494" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Выручка по рейсам</text>
+<g transform="translate(49 262) scale(0.917)">
+<path d="M3 21V5A2 2 0 0 1 5 3H12A2 2 0 0 1 14 5V21M1.5 21H15.5M6 6H11V10H6ZM14 13H15.5Q17 13 17 15V17.5A2 2 0 0 0 21 17.5V8L17 4M18 5V8Q18 10 21 10" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="279.993" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Закупки и перемещения топлива</text>
+<g transform="translate(49 293.5) scale(0.917)">
+<path d="M21 5.2L17.4 8.8L14.9 8.2L14.2 5.7L17.8 2.1A6.4 6.4 0 0 0 10 10L3 17A2.8 2.8 0 0 0 7 21L14 14A6.6 6.6 0 0 0 21 5.2Z" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="311.493" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Затраты на ремонт, ТО и шины</text>
+<g transform="translate(49 325) scale(0.917)">
+<path d="M3 9Q12 0 21 9M6.5 12.5Q12 7 17.5 12.5M9.5 16Q12 13.5 14.5 16M11.5 19.5H12.5" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="342.993" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">Привязка транспондеров к ТС</text>
+<g transform="translate(49 356.5) scale(0.917)">
+<path d="M8 11L5 14A4 4 0 0 0 11 20L14 17M16 13L19 10A4 4 0 0 0 13 4L10 7M8 16L16 8" fill="none" stroke="#346b91" stroke-width="1.75"/>
+</g>
+<text x="88" y="374.493" font-size="19.7" font-weight="500" fill="#0b2843" letter-spacing="-0.21">ID машин в Wialon</text>
+<rect x="23" y="405" width="385" height="99" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="24" y="403.5" width="383" height="99" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="24" y="402" width="383" height="99" rx="16" fill="#ffffff"/>
+<rect x="24" y="402" width="383" height="99" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="40" y="427.5" width="48" height="48" rx="14" fill="#e7f1ff"/>
+<g transform="translate(50.5 438) scale(1.125)">
+<path d="M20 10C20 15.6 12 22 12 22S4 15.6 4 10A8 8 0 0 1 20 10ZM15 10A3 3 0 1 1 9 10A3 3 0 1 1 15 10Z" fill="none" stroke="#285fba" stroke-width="1.8"/>
+</g>
+<text x="103" y="431.988" font-size="22.5" font-weight="700" fill="#0b2843" letter-spacing="-0.25">Wialon API</text>
+<text x="103" y="459.923" font-size="19.5" font-weight="400" fill="#3a576e" letter-spacing="-0.2">Остатки топлива в баках</text>
+<text x="103" y="483.923" font-size="19.5" font-weight="400" fill="#3a576e" letter-spacing="-0.2">на начало и конец суток</text>
+<rect x="23" y="516" width="385" height="99" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="24" y="514.5" width="383" height="99" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="24" y="513" width="383" height="99" rx="16" fill="#ffffff"/>
+<rect x="24" y="513" width="383" height="99" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="40" y="538.5" width="48" height="48" rx="14" fill="#dff6f0"/>
+<g transform="translate(50.5 549) scale(1.125)">
+<path d="M7 3L2 21H22L17 3ZM12 3V6M12 10V13M12 17V21" fill="none" stroke="#067c6e" stroke-width="1.8"/>
+</g>
+<text x="103" y="542.987" font-size="22.5" font-weight="700" fill="#0b2843" letter-spacing="-0.25">Автодор и Платон</text>
+<text x="103" y="570.923" font-size="19.5" font-weight="400" fill="#3a576e" letter-spacing="-0.2">Плата за проезд по выгрузкам</text>
+<text x="103" y="594.923" font-size="19.5" font-weight="400" fill="#3a576e" letter-spacing="-0.2">из личных кабинетов</text>
+<rect x="23" y="627" width="385" height="100" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="24" y="625.5" width="383" height="100" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="24" y="624" width="383" height="100" rx="16" fill="#ffffff"/>
+<rect x="24" y="624" width="383" height="100" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="40" y="650" width="48" height="48" rx="14" fill="#eeebff"/>
+<g transform="translate(50.5 660.5) scale(1.125)">
+<path d="M10 4H4Q2 4 2 6V15Q2 17 4 17H6V21L11 17H20Q22 17 22 15V6Q22 4 20 4ZM6 9H18M6 13H14" fill="none" stroke="#624cac" stroke-width="1.8"/>
+</g>
+<text x="103" y="653.987" font-size="22.5" font-weight="700" fill="#0b2843" letter-spacing="-0.25">Сотрудники</text>
+<text x="103" y="681.923" font-size="19.5" font-weight="400" fill="#3a576e" letter-spacing="-0.2">Планы, готовность техники</text>
+<text x="103" y="705.923" font-size="19.5" font-weight="400" fill="#3a576e" letter-spacing="-0.2">и причины отклонений</text>
+</g>
+<g id="registry">
+<rect x="453" y="73" width="362" height="657" rx="21" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="454" y="70" width="360" height="657" rx="20" fill="#153e58" fill-opacity="0.035"/>
+<rect x="454" y="67" width="360" height="657" rx="20" fill="url(#gradient4)"/>
+<g clip-path="url(#ledger)">
+<path d="M300 67 L95 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M300 67 L505 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M333 67 L128 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M333 67 L538 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M366 67 L161 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M366 67 L571 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M399 67 L194 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M399 67 L604 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M432 67 L227 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M432 67 L637 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M465 67 L260 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M465 67 L670 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M498 67 L293 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M498 67 L703 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M531 67 L326 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M531 67 L736 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M564 67 L359 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M564 67 L769 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M597 67 L392 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M597 67 L802 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M630 67 L425 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M630 67 L835 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M663 67 L458 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M663 67 L868 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M696 67 L491 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M696 67 L901 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M729 67 L524 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M729 67 L934 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M762 67 L557 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M762 67 L967 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M795 67 L590 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M795 67 L1000 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M828 67 L623 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M828 67 L1033 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M861 67 L656 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M861 67 L1066 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M894 67 L689 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M894 67 L1099 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M927 67 L722 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M927 67 L1132 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M960 67 L755 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M960 67 L1165 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M993 67 L788 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M993 67 L1198 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1026 67 L821 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1026 67 L1231 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1059 67 L854 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1059 67 L1264 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1092 67 L887 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<path d="M1092 67 L1297 163" fill="none" stroke="#b5ebf5" stroke-opacity="0.106" stroke-width="0.9"/>
+<rect x="454" y="67" width="360" height="105" rx="0" fill="url(#gradient5)"/>
+</g>
+<g transform="translate(753 119) scale(.81)">
+<g transform="translate(0 34)">
+<path d="M-51 0V6L0 30V24Z" fill="#357794" stroke="#6ebad5" stroke-width="0.9"/>
+<path d="M51 0V6L0 30V24Z" fill="#17516a" stroke="#6ebad5" stroke-width="0.9"/>
+<path d="M-51 0L0 -24L51 0L0 24Z" fill="#276a86" stroke="#6ebad5" stroke-width="1"/>
+</g>
+<g transform="translate(0 17)">
+<path d="M-51 0V6L0 30V24Z" fill="#198f92" stroke="#75f7d9" stroke-width="0.9"/>
+<path d="M51 0V6L0 30V24Z" fill="#17777c" stroke="#75f7d9" stroke-width="0.9"/>
+<path d="M-51 0L0 -24L51 0L0 24Z" fill="#41c3b9" stroke="#75f7d9" stroke-width="1"/>
+</g>
+<g transform="translate(0 0)">
+<path d="M-51 0V6L0 30V24Z" fill="#6cdcc5" stroke="#ddfff7" stroke-width="0.9"/>
+<path d="M51 0V6L0 30V24Z" fill="#42b6a4" stroke="#ddfff7" stroke-width="0.9"/>
+<path d="M-51 0L0 -24L51 0L0 24Z" fill="#a2ffe5" stroke="#ddfff7" stroke-width="1"/>
+<g transform="matrix(1 .468 -1 .468 0 -13.6)">
+<rect x="0" y="0" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="0" y="10" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="0" y="20" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="10" y="0" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="10" y="10" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="10" y="20" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="20" y="0" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="20" y="10" width="8" height="8" rx="1" fill="#105969"/>
+<rect x="20" y="20" width="8" height="8" rx="1" fill="#105969"/>
+</g>
+</g>
+</g>
+<text x="478" y="111.1" font-size="20" font-weight="600" fill="#84f1d6">Google Таблицы</text>
+<text x="477" y="153.118" font-size="28.5" font-weight="700" fill="#ffffff" letter-spacing="-0.7">Техника по дням</text>
+<path d="M476 188 L792 188" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(475 202) scale(1.167)">
+<path d="M5 5H19A2 2 0 0 1 21 7V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V7A2 2 0 0 1 5 5ZM7.5 3V7M16.5 3V7M3.3 10H20.7M7 14H8M12 14H13M7 17.5H8M12 17.5H13M16.5 14H17.5" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="516" y="223.094" font-size="22.8" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Машина и дата</text>
+<text x="516" y="252.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">Одна строка на машину</text>
+<text x="516" y="277.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">за сутки. В ней видны</text>
+<text x="516" y="302.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">автоколонна и сцепка</text>
+<path d="M476 320 L792 320" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(475 334) scale(1.167)">
+<path d="M8 11L5 14A4 4 0 0 0 11 20L14 17M16 13L19 10A4 4 0 0 0 13 4L10 7M8 16L16 8" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="516" y="355.094" font-size="22.8" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Связь с Wialon</text>
+<text x="516" y="384.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">По ID из 1С скрипт</text>
+<text x="516" y="409.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">подставляет остатки топлива</text>
+<text x="516" y="434.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">в строку нужной машины</text>
+<path d="M476 452 L792 452" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(475 466) scale(1.167)">
+<path d="M20 6V2M20 6H16M4 18V22M4 18H8M20 6A9.6 9.6 0 0 0 3 10M4 18A9.6 9.6 0 0 0 21 14M12 7V12L15 14" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="516" y="487.094" font-size="22.8" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Автозагрузка</text>
+<text x="516" y="516.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">Google Apps Script</text>
+<text x="516" y="541.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">забирает файлы с почты</text>
+<text x="516" y="566.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">по расписанию</text>
+<path d="M476 584 L792 584" fill="none" stroke="#80b3c6" stroke-opacity="0.42" stroke-width="1.2"/>
+<g transform="translate(475 598) scale(1.167)">
+<path d="M12 2.2L20 5V11C20 16 17 20 12 22C7 20 4 16 4 11V5ZM8.5 11.6L11 14L16 9" fill="none" stroke="#84f1d6" stroke-width="1.8"/>
+</g>
+<text x="516" y="619.094" font-size="22.8" font-weight="700" fill="#ffffff" letter-spacing="-0.25">Сверка истории</text>
+<text x="516" y="648.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">При исправлениях в 1С</text>
+<text x="516" y="673.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">данные за прошлые дни</text>
+<text x="516" y="698.958" font-size="19.6" font-weight="400" fill="#d7e9f4" letter-spacing="-0.16">обновляются без дублей</text>
+</g>
+<g id="reports">
+<rect x="860" y="70" width="397" height="657" rx="17" fill="#0c3552" fill-opacity="0.063"/>
+<rect x="861" y="68.5" width="395" height="657" rx="16" fill="#153e58" fill-opacity="0.035"/>
+<rect x="861" y="67" width="395" height="657" rx="16" fill="#ffffff"/>
+<rect x="861" y="67" width="395" height="657" rx="16" fill="none" stroke="#cfdee8" stroke-width="1.25"/>
+<rect x="877" y="82.5" width="42" height="42" rx="12" fill="#dff6f0"/>
+<g transform="translate(885.5 91) scale(1.042)">
+<path d="M10 3A9 9 0 1 0 21 14H10ZM14 2V10H22Q21 3 14 2Z" fill="none" stroke="#037868" stroke-width="1.85"/>
+</g>
+<text x="933" y="97.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Суточный финрезультат</text>
+<text x="933" y="124.138" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Выручка и затраты по машинам</text>
+<path d="M878 140 L1239 140" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="155.5" width="42" height="42" rx="12" fill="#e7f1ff"/>
+<g transform="translate(885.5 164) scale(1.042)">
+<path d="M4 19A10 10 0 1 1 20 19ZM12 14L17.5 8.5M6 12H7M12 6V7M17 12H18M13.5 14A1.5 1.5 0 1 0 10.5 14A1.5 1.5 0 1 0 13.5 14Z" fill="none" stroke="#285fba" stroke-width="1.85"/>
+</g>
+<text x="933" y="170.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">КТГ механиков</text>
+<text x="933" y="197.138" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Готовность техники и простои</text>
+<path d="M878 213 L1239 213" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="228.5" width="42" height="42" rx="12" fill="#e7f1ff"/>
+<g transform="translate(885.5 237) scale(1.042)">
+<path d="M21 5.2L17.4 8.8L14.9 8.2L14.2 5.7L17.8 2.1A6.4 6.4 0 0 0 10 10L3 17A2.8 2.8 0 0 0 7 21L14 14A6.6 6.6 0 0 0 21 5.2Z" fill="none" stroke="#285fba" stroke-width="1.85"/>
+</g>
+<text x="933" y="243.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Регламентные ремонты</text>
+<text x="933" y="270.139" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Сколько километров до ТО</text>
+<path d="M878 286 L1239 286" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="301.5" width="42" height="42" rx="12" fill="#efecff"/>
+<g transform="translate(885.5 310) scale(1.042)">
+<path d="M2 17V5H14V17H9M14 9H18.5L22 13.5V17H21M14 17H16M2 17H4M4 17.5A2.5 2.5 0 1 0 9 17.5A2.5 2.5 0 1 0 4 17.5M16 17.5A2.5 2.5 0 1 0 21 17.5A2.5 2.5 0 1 0 16 17.5M14 13.5H21" fill="none" stroke="#624cac" stroke-width="1.85"/>
+</g>
+<text x="933" y="316.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Логистика АК 1</text>
+<text x="933" y="343.139" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">План и факт рейсов по дням</text>
+<path d="M878 359 L1239 359" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="374.5" width="42" height="42" rx="12" fill="#efecff"/>
+<g transform="translate(885.5 383) scale(1.042)">
+<path d="M2 17V5H14V17H9M14 9H18.5L22 13.5V17H21M14 17H16M2 17H4M4 17.5A2.5 2.5 0 1 0 9 17.5A2.5 2.5 0 1 0 4 17.5M16 17.5A2.5 2.5 0 1 0 21 17.5A2.5 2.5 0 1 0 16 17.5M14 13.5H21" fill="none" stroke="#624cac" stroke-width="1.85"/>
+</g>
+<text x="933" y="389.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Логистика АК 2</text>
+<text x="933" y="416.139" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">План и факт рейсов по дням</text>
+<path d="M878 432 L1239 432" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="447.5" width="42" height="42" rx="12" fill="#fff0de"/>
+<g transform="translate(885.5 456) scale(1.042)">
+<path d="M20 6H5A2 2 0 0 1 5 2H17V6M3 4V18Q3 21 6 21H20V16H16A2.5 2.5 0 0 1 16 11H20ZM17 13.5H17.2" fill="none" stroke="#ae510e" stroke-width="1.85"/>
+</g>
+<text x="933" y="462.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Ремонты · план и факт</text>
+<text x="933" y="489.139" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Отклонения от бюджета</text>
+<path d="M878 505 L1239 505" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="520.5" width="42" height="42" rx="12" fill="#fff0de"/>
+<g transform="translate(885.5 529) scale(1.042)">
+<path d="M3 21V5A2 2 0 0 1 5 3H12A2 2 0 0 1 14 5V21M1.5 21H15.5M6 6H11V10H6ZM14 13H15.5Q17 13 17 15V17.5A2 2 0 0 0 21 17.5V8L17 4M18 5V8Q18 10 21 10" fill="none" stroke="#ae510e" stroke-width="1.85"/>
+</g>
+<text x="933" y="535.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Топливо · план и факт</text>
+<text x="933" y="562.139" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Расход в литрах и рублях</text>
+<path d="M878 578 L1239 578" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="593.5" width="42" height="42" rx="12" fill="#dff6f0"/>
+<g transform="translate(885.5 602) scale(1.042)">
+<path d="M3 20H21M5 16V13M11.5 16V10M18 16V7M3 9L9 5L13 6L20 2" fill="none" stroke="#037868" stroke-width="1.85"/>
+</g>
+<text x="933" y="608.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Маржинальность</text>
+<text x="933" y="635.139" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">По неделям и автоколоннам</text>
+<path d="M878 651 L1239 651" fill="none" stroke="#dce7ee" stroke-width="1.15"/>
+<rect x="877" y="666.5" width="42" height="42" rx="12" fill="#dff6f0"/>
+<g transform="translate(885.5 675) scale(1.042)">
+<path d="M3 3H11V12H3ZM15 3H21V8H15ZM3 16H11V21H3ZM15 12H21V21H15Z" fill="none" stroke="#037868" stroke-width="1.85"/>
+</g>
+<text x="933" y="681.239" font-size="21.8" font-weight="700" fill="#0b2843" letter-spacing="-0.28">Дашборды руководства</text>
+<text x="933" y="708.139" font-size="18.7" font-weight="400" fill="#3a576e" letter-spacing="-0.19">Динамика затрат и отклонения</text>
+</g>
+<g id="connections">
+<path d="M407 229 C434 229 424 229 443 229" fill="none" stroke="#3976ae" stroke-width="2.4"/>
+<circle cx="407" cy="229" r="4.3" fill="#3976ae"/>
+<circle cx="407" cy="229" r="1.65" fill="#ffffff"/>
+<g transform="translate(451 229)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#3976ae" stroke="#3976ae" stroke-width="1.2"/>
+</g>
+<path d="M407 451.5 C434 451.5 424 406 443 406" fill="none" stroke="#3976ae" stroke-width="2.4"/>
+<circle cx="407" cy="451.5" r="4.3" fill="#3976ae"/>
+<circle cx="407" cy="451.5" r="1.65" fill="#ffffff"/>
+<g transform="translate(451 406)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#3976ae" stroke="#3976ae" stroke-width="1.2"/>
+</g>
+<path d="M407 562.5 C434 562.5 424 518 443 518" fill="none" stroke="#3976ae" stroke-width="2.4"/>
+<circle cx="407" cy="562.5" r="4.3" fill="#3976ae"/>
+<circle cx="407" cy="562.5" r="1.65" fill="#ffffff"/>
+<g transform="translate(451 518)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#3976ae" stroke="#3976ae" stroke-width="1.2"/>
+</g>
+<path d="M407 674 C434 674 424 630 443 630" fill="none" stroke="#3976ae" stroke-width="2.4"/>
+<circle cx="407" cy="674" r="4.3" fill="#3976ae"/>
+<circle cx="407" cy="674" r="1.65" fill="#ffffff"/>
+<g transform="translate(451 630)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#3976ae" stroke="#3976ae" stroke-width="1.2"/>
+</g>
+<path d="M814 395.5 L834 395.5" fill="none" stroke="#0b9483" stroke-width="2.4"/>
+<circle cx="814" cy="395.5" r="4.7" fill="#0b9483"/>
+<circle cx="814" cy="395.5" r="2" fill="#ffffff"/>
+<path d="M834 103.5 L834 687.5" fill="none" stroke="#0b9483" stroke-width="2.25"/>
+<path d="M834 103.5 L851 103.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="103.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 103.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 176.5 L851 176.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="176.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 176.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 249.5 L851 249.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="249.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 249.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 322.5 L851 322.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="322.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 322.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 395.5 L851 395.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="395.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 395.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 468.5 L851 468.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="468.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 468.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 541.5 L851 541.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="541.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 541.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 614.5 L851 614.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="614.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 614.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+<path d="M834 687.5 L851 687.5" fill="none" stroke="#0b9483" stroke-width="2.2"/>
+<circle cx="834" cy="687.5" r="3.55" fill="#0b9483"/>
+<g transform="translate(858 687.5)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#0b9483" stroke="#0b9483" stroke-width="1.2"/>
+</g>
+</g>
+<g id="impact">
+<rect x="24" y="747" width="1232" height="66" rx="16" fill="url(#gradient6)" stroke="#9bd8ce" stroke-width="1.4"/>
+<text x="109" y="786.875" font-size="25" font-weight="700" fill="#075951" letter-spacing="-0.25" text-anchor="middle">1 реестр</text>
+<path d="M183 780 L213 780" fill="none" stroke="#087f75" stroke-width="2.6"/>
+<g transform="translate(218 780)">
+<path d="M0 0L-11 -6L-11 6Z" fill="#087f75" stroke="#087f75" stroke-width="1.2"/>
+</g>
+<text x="305" y="786.875" font-size="25" font-weight="700" fill="#075951" letter-spacing="-0.25" text-anchor="middle">9 отчётов</text>
+<path d="M399 761 L399 799" fill="none" stroke="#93cabe" stroke-width="1.5"/>
+<text x="826" y="785.81" font-size="22" font-weight="600" fill="#104e50" letter-spacing="-0.2" text-anchor="middle">Четыре отдела получают отчёты без повторных выгрузок из 1С</text>
+</g>
+<rect x="1" y="1" width="1278" height="832" rx="21" fill="none" stroke="#d4e4ee" stroke-width="1.6"/>
+</g>
+</svg>
