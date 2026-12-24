@@ -8,44 +8,44 @@
 
 <table>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/model.svg"></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/model.svg"></picture></td>
 <td width="93%"><strong>Моделирование данных.</strong> Проектирую единые реестры и витрины для нескольких отделов.<br><em>Справочники · Связи между таблицами · История изменений · Агрегация данных</em></td>
 </tr>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/report.svg"></td>
-<td width="93%"><strong>Настройка 1С.</strong> Разрабатываю отчёты под задачи бизнеса и настраиваю рассылки по расписанию.<br><em>1С:Предприятие · 1С:ЗУП · БИТ.Автотранспорт · Универсальный отчёт · Регистры</em></td>
-</tr>
-<tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/data.svg"></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/data.svg"></picture></td>
 <td width="93%"><strong>Интеграция систем.</strong> Связываю данные о продажах, оплатах, рейсах и дорожных сборах.<br><em>МойСклад API · Wialon API · REST API · JSON · Автодор · Платон · ЗСД</em></td>
 </tr>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/auto.svg"></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/auto.svg"></picture></td>
 <td width="93%"><strong>Автоматизация загрузок (ETL).</strong> Обрабатываю файлы из 1С и загружаю данные в Google Таблицы.<br><em>JavaScript · Google Apps Script · Google Sheets API · Gmail · Google Диск · Триггеры</em></td>
 </tr>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/check.svg"></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/check.svg"></picture></td>
 <td width="93%"><strong>Контроль качества.</strong> Сопоставляю документы и выделяю операции, требующие проверки.<br><em>Проверка полноты загрузки · Поиск дублей · Сверка по ID · Журнал расхождений</em></td>
 </tr>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/analysis.svg"></td>
-<td width="93%"><strong>Финансовый анализ.</strong> Разбираю, как объём продаж, цены и затраты влияют на прибыль.<br><em>P&L · Контроль бюджета · План-фактный анализ · Маржинальность · Прогноз выручки</em></td>
-</tr>
-<tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/dash.svg"></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/dash.svg"></picture></td>
 <td width="93%"><strong>Визуализация данных.</strong> Строю дашборды с переходом от общей суммы к исходной операции.<br><em>Google Таблицы · Excel · Сводные таблицы · Динамические графики · Фильтры</em></td>
 </tr>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/send.svg"></td>
-<td width="93%"><strong>Отчётность в Telegram.</strong> Разрабатываю ботов, которые отправляют руководителям готовые сводки.<br><em>Telegram Bot API · Автоматические рассылки · Уведомления об отклонениях</em></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/analysis.svg"></picture></td>
+<td width="93%"><strong>Финансовый анализ.</strong> Разбираю, как объём продаж, цены и затраты влияют на прибыль.<br><em>P&L · Контроль бюджета · План-фактный анализ · Маржинальность · Прогноз выручки</em></td>
 </tr>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/jobs.svg"></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/jobs.svg"></picture></td>
 <td width="93%"><strong>Анализ бизнес-процессов.</strong> Выявляю повторный ввод данных и лишние этапы сверки.<br><em>Внутренний аудит · Сбор требований · Описание процессов · Прототипирование</em></td>
 </tr>
 <tr>
-<td align="center" width="7%"><img alt="" width="36" src="assets/skills/team.svg"></td>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/report.svg"></picture></td>
+<td width="93%"><strong>Настройка 1С.</strong> Разрабатываю отчёты под задачи бизнеса и настраиваю рассылки по расписанию.<br><em>1С:Предприятие · 1С:ЗУП · БИТ.Автотранспорт · Универсальный отчёт · Регистры</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/team.svg"></picture></td>
 <td width="93%"><strong>Внедрение решений.</strong> Согласовываю правила расчёта и обучаю команды работе с отчётами.<br><em>Технические задания для разработчиков 1С · Контрольные примеры · Инструкции</em></td>
+</tr>
+<tr>
+<td align="center" width="7%"><picture><img alt="" width="36" src="assets/skills/send.svg"></picture></td>
+<td width="93%"><strong>Отчётность в Telegram.</strong> Разрабатываю ботов, которые отправляют руководителям готовые сводки.<br><em>Telegram Bot API · Автоматические рассылки · Уведомления об отклонениях</em></td>
 </tr>
 </table>
 
